@@ -1,0 +1,2769 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<div class="top"><div class="left"><button class="pen"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button><span>Prajna Ai</span></div><div class="right"><button class="pen"><svg viewBox="0 0 24 24"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg></button><div class="prof">ফ</div></div></div>
+<div class="chat">
+<div class="me">আমাকে ৫ এর নামতা লিখে দাও</div>
+<div class="reply">
+<div class="ai">এই নিন! for লুপ দিয়ে করা যায়।</div>
+<div class="pic">ছবি<button class="dl"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 11l5 5 5-5M5 20h14"/></svg></button></div>
+<div class="code">
+<div class="codebar"><span>python</span><button class="copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button></div>
+<pre>for i in range(1, 11):
+    print(5, "x", i, "=", 5 * i)</pre>
+</div>
+<div class="acts">
+<button class="like"><svg viewBox="0 0 24 24"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg></button>
+<button class="dislike"><svg viewBox="0 0 24 24"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3zm7-13h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17"/></svg></button>
+<button class="share"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg></button>
+<button class="copyans"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
+<button class="speak"><svg viewBox="0 0 24 24"><path d="M11 5L6             9H2v6h4l5 4zM19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg></button>
+</div>
+</div>
+<div class="cover"></div>
+<textarea class="box" placeholder="এখানে লিখুন..."></textarea>
+<button class="plus">+</button>
+<button class="send">↑</button>
+<button class="live"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 8v8M21 11v2"/></svg></button>
+</div>  
+<div class="sheet">
+<div class="shead"><button class="sx">✕</button><span>মতামত দিন</span><span class="sicon"></span></div>
+<div class="stypebox">
+<p class="slabel">কী ধরনের সমস্যা? (ঐচ্ছিক)</p>
+<select class="stype"><option>অন্য কিছু</option><option>ভুল তথ্য</option><option>বুঝতে পারেনি</option><option>কোড কাজ করেনি</option><option>ক্ষতিকর বা অনুপযুক্ত</option></select>
+</div>
+<p class="slabel">কিছু লিখতে চাইলে লিখুন (ঐচ্ছিক)</p>
+<textarea class="sbox" placeholder="এই উত্তরে কী কেমন লাগলো?"></textarea>
+<p class="snote">এই মতামত আপাতত কোথাও পাঠানো হবে না, শুধু দেখার জন্য।</p>
+<button class="ssend">মতামত পাঠান</button>
+</div>
+<div class="shsheet">
+  <div class="shhead"><button class="shx">✕</button><span>শেয়ার করুন</span></div>
+  <a class="shopt" id="sh-wa">WhatsApp</a>
+  <a class="shopt" id="sh-tg">Telegram</a>
+  <a class="shopt" id="sh-mail">ইমেইল</a>
+  <button class="shopt" id="sh-copy">কপি করুন</button>
+</div>
+<div class="voice">
+  <div class="orb"></div>
+  <p class="vtext">শুনছি...</p>
+  <div class="vbtns">
+    <button class="vmic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+    <button class="vend">✕</button>
+  </div>
+</div>
+<div class="plussheet">
+  <div class="phead"><button class="px">✕</button><span>যোগ করুন</span></div>
+  <div class="pgrid">
+    <button class="pbox"><span class="pico">📷</span>ক্যামেরা</button>
+    <button class="pbox"><span class="pico">🖼️</span>ছবি</button>
+    <button class="pbox"><span class="pico">📄</span>ফাইল</button>
+  </div>
+</div>
+<input type="file" accept="image/*,video/*" class="picker" hidden>
+<div class="attach"><img class="thumb"><span class="atag">MP4</span><span class="aname">51412</span><button class="adel">✕</button></div>
+
+<div class="viewer"><button class="vx">✕</button><img class="vimg"><video class="vvid" controls playsinline></video></div>
+<div class="msheet"><div class="mhead"><button class="mx">✕</button><span>মেসেজ</span></div><button class="mopt" id="m-copy">কপি করুন</button><button class="mopt" id="m-edit">লেখার ঘরে নিন</button><button class="mopt red" id="m-del">মুছুন</button></div>
+<div class="dshade"></div>
+<div class="drawer">
+  <div class="dhead"><span>Prajna Ai</span><button class="dsearch">🔍</button><button class="dx">✕</button></div>
+  <input class="dsbox" placeholder="চ্যাট খুঁজুন...">
+  <button class="dnew">✏️ নতুন চ্যাট</button>
+  <button class="dopt">▦ লাইব্রেরি</button>
+  <button class="dopt">🖼️ ছবি</button>
+  <div class="dlist">
+    <p class="dlabel">সব চ্যাট</p>
+    <div class="ditem">৫ এর নামতা</div>
+    <div class="ditem">for লুপ</div>
+    <div class="ditem">ছবির ডিজাইন</div>
+    <div class="ditem">এআই অ্যাপ বানানো</div>
+  </div>
+  <div class="dfoot"><span class="dava">ফ</span><span class="dname">ফরিদুল</span><button class="dset">⚙️</button></div>
+</div>
+<div class="chmenu">
+  <div class="chmhead"><button class="chmx">✕</button><span>চ্যাট</span></div>
+  <button class="chmopt" id="ch-rename">✏️ নাম বদলান</button>
+  <button class="chmopt red" id="ch-del">🗑️ মুছুন</button>
+</div>
+<div class="imgpage">
+  <div class="ighead"><button class="igback">←</button><span>ছবি</span></div>
+  <div class="igbody">
+    <p class="ighint">কী ছবি বানাতে চান লিখুন। ছবি দিয়ে বলতে পারেন কী বদলাতে হবে (যেমন: কার্টুন বানাও)।</p>
+    <div class="igout"></div>
+  </div>
+  <img class="igprev" alt="">
+  <div class="igbar">
+    <button class="igplus">+</button>
+    <input class="igprompt" placeholder="এখানে লিখুন...">
+    <button class="igmake">↑</button>
+  </div>
+  <input type="file" accept="image/*" class="igfile" </button>
+</div>
+<div class="libpage">
+  <div class="lbhead"><button class="lbback">←</button><span>লাইব্রেরি</span></div>
+  <div class="lbtabs"><button class="lbtab on" data-t="all">সব</button><button class="lbtab" data-t="photo">ছবি</button><button class="lbtab" data-t="file">ফাইল</button></div>
+  <div class="lbgrid"></div>
+</div>
+<div class="setpage">
+  <div class="sethead"><button class="setback">←</button><span>সেটিংস</span></div>
+  <div class="sbody">
+    <div class="scard"><p class="slabel">আপনার নাম</p><input class="sinput snm" placeholder="নাম লিখুন"><button class="sbtn ssave">নাম সেভ করুন</button></div>
+<div class="scard"><p class="slabel">লেখার আকার</p><div class="srow" data-k="fs"><button class="sopt" data-v="small">ছোট</button><button class="sopt" data-v="mid">মাঝারি</button><button class="sopt" data-v="big">বড়</button></div></div>
+<div class="scard"><p class="slabel">রং</p><div class="srow" data-k="theme"><button class="sopt" data-v="light">দিনের</button><button class="sopt" data-v="dark">অন্ধকার</button></div></div>
+<div class="scard"><p class="slabel">AI-র উত্তরের ধরন</p><div class="srow" data-k="style"><button class="sopt" data-v="short">সংক্ষিপ্ত</button><button class="sopt" data-v="mid">সাধারণ</button><button class="sopt" data-v="long">বিস্তারিত</button></div></div>
+<div class="scard"><p class="slabel">কণ্ঠ</p><div class="srow" data-k="tone"><button class="sopt" data-v="woman">মহিলা</button><button class="sopt" data-v="man">পুরুষ</button><button class="sopt" data-v="boy">ছেলে</button></div></div>
+<div class="scard"><p class="slabel">ভয়েস</p><div class="srow" data-k="voice"><button class="sopt" data-v="on">কথা বলবে</button><button class="sopt" data-v="off">চুপ থাকবে</button></div><div class="srow" data-k="speed"><button class="sopt" data-v="slow">ধীরে</button><button class="sopt" data-v="norm">স্বাভাবিক</button><button class="sopt" data-v="fast">দ্রুত</button></div></div>
+<div class="scard"><p class="slabel">চ্যাট</p><button class="sbtn red sclear">সব চ্যাট মুছুন</button></div>
+    <div class="scard"><p class="slabel">অ্যাপ সম্পর্কে</p><p class="sabout">নাম: সহকারী<br>নির্মাতা: মোহাম্মদ ফরিদুল ইসলাম ফখরুল<br>প্রযুক্তি: Google Gemini</p></div>
+    <div class="scard"><p class="slabel">আমার সম্পর্কে (AI আপনাকে মনে রাখবে)</p><textarea class="sinput sme" rows="3" placeholder="যেমন: আমি ছাত্র, আমার প্রিয় বিষয় কম্পিউটার"></textarea><button class="sbtn sme-save">সেভ করুন</button></div>
+<div class="scard"><p class="slabel">চ্যাট ডাউনলোড</p><button class="sbtn sexport">সব চ্যাট ফাইলে নামান</button></div>
+<div class="scard"><p class="slabel">সাহায্য ও সমস্যা জানান</p><textarea class="sinput sprob" rows="3" placeholder="কী সমস্যা হচ্ছে লিখুন"></textarea><button class="sbtn sprob-send">জমা দিন</button></div>
+<div class="scard"><p class="slabel">AI-র ভূমিকা</p><div class="srow" data-k="role"><button class="sopt" data-v="helper">সহায়ক</button><button class="sopt" data-v="teacher">শিক্ষক</button><button class="sopt" data-v="friend">বন্ধু</button></div></div>
+<div class="scard"><p class="slabel">উত্তরের ভাষা</p><div class="srow" data-k="lang"><button class="sopt" data-v="bn">বাংলা</button><button class="sopt" data-v="en">English</button><button class="sopt" data-v="mix">দুটো মিলিয়ে</button></div></div>
+<div class="scard"><p class="slabel">জায়গা ব্যবহার</p><p class="sabout sstore">হিসাব হচ্ছে...</p><button class="sbtn sclearlib">লাইব্রেরির ছবি মুছুন</button></div>
+<div class="scard"><p class="slabel">ব্যাকআপ ও ফিরিয়ে আনা</p><button class="sbtn sbackup">ব্যাকআপ ফাইল নামান</button><button class="sbtn srestore">ব্যাকআপ থেকে ফিরিয়ে আনুন</button><input type="file" class="srestfile" accept=".json,application/json" hidden></div>
+<div class="scard"><p class="slabel">অ্যাপের ভাষা</p><div class="srow"><button class="slangb" data-l="বাংলা">বাংলা</button><button class="slangb" data-l="English">English</button><button class="slangb" data-l="हिन्दी">हिन्दी</button></div><div class="srow"><button class="slangb" data-l="العربية">العربية</button><button class="slangb" data-l="Español">Español</button><button class="slangb" data-l="Français">Français</button></div><input class="sinput slangin" placeholder="অন্য কোনো ভাষার নাম লিখুন"><button class="sbtn slangok">প্রয়োগ করুন</button><p class="sabout slangst"></p></div>
+  </div>
+</div>
+
+
+<style>
+.top { 
+background: purple;
+color: white;
+padding: 16px; 
+position: fixed;
+top: 0;
+ left: 0;
+ right: 0;
+font-size: 22px; 
+font-weight: bold; 
+display: flex; align-items: center; justify-content: space-between;
+ }
+ .box { 
+ position: fixed; 
+ bottom: 10px;
+  left: 20px;
+width: 90%;
+padding: 17px;
+ border-radius: 20px;
+border: 2px solid purple;
+resize: none;
+outline: none; 
+}
+.box {
+ padding-left: 56px;
+ padding-right: 56px; 
+ field-sizing: content;
+ max-height: 120px;
+ }
+  .send, .live {
+  position: fixed; 
+ bottom: 17px;
+  left: calc(94% - 38px); 
+ width: 40px; 
+ height: 40px; 
+ padding: 0;
+  border: 0; 
+ border-radius: 20px;
+  background: lavender;
+  color: purple; 
+  font-size: 22px; 
+  }
+  .box:placeholder-shown ~ .send { display: none; }
+.box:not(:placeholder-shown) ~ .live { display: none; }
+ .plus { 
+ position: fixed;
+  bottom: 17px; 
+ left: 23px; width: 40px;
+  height: 40px; 
+ padding: 0;
+  border: 0; 
+  border-radius: 20px;
+  background: transparent; 
+ color: purple; 
+ font-size: 35px; }
+ body { padding-top: 80px; background: #efeae2;}
+ .me { background: #fffbe6; color: black; padding: 12px 16px; border-radius: 20px; width: fit-content; margin-left: auto; }
+  .ai { color: black; padding: 12px 16px;
+   }
+.acts { display: flex; gap: 8px; margin: 0px 0 0 8px; }
+.acts button { background: transparent; border: 0; padding: 4px; color: black; }
+.acts svg { width: 22px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.prof { width: 36px; height: 36px; border-radius: 18px; background: #ffd24a; color: purple; text-align: center; line-height: 36px; font-size: 20px; }
+.right { display: flex; align-items: center; gap: 16px; }
+.pen { background: transparent; border: 0; padding: 0; color: white; }
+.pen svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.left { display: flex; align-items: center; gap: 12px; }
+.code { background: black; color: #f4efff; border-radius: 28px; margin: 12px 16px; overflow: hidden; }
+.codebar { display: flex; justify-content: space-between; align-items: center; padding: 20px 22px 0; font-size: 16px; }
+.copy { background: transparent; border: 0; color: white; padding: 0; }
+.copy svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+pre { margin: 0; padding: 18px 22px 22px; font-size: 15px; overflow-x: auto; }
+.cover { position: fixed; bottom: 0; left: 0; right: 0; height: 80px; background: #efeae2; }
+body { padding-top: 80px; padding-bottom: 100px; background: #efeae2; }
+html, body { overscroll-behavior: none; }
+.chat { position: fixed; top: 80px; bottom: 80px; left: 0; right: 0; padding: 0 8px; overflow-y: auto; overscroll-behavior: contain; }
+.pic { background: #cfc4e8; color: purple; height: 160px; width: 70%; margin: 12px 16px; border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 22px; }
+.pic { position: relative; }
+.dl { position: absolute; right: 10px; bottom: 10px; width: 40px; height: 40px; border: 0; border-radius: 20px; background: rgba(0,0,0,0.6); color: white; padding: 0; }
+.dl svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.acts { margin-bottom: 14px; }
+.me { max-width: 80%; }
+.pic { margin: 0 16px; }
+.acts button.on { color: purple; }
+.sheet { display: none; position: fixed; left: 0; right: 0; bottom: 0; background: #f9f8f6; border-radius: 28px 28px 0 0; padding: 20px; z-index: 10; box-shadow: 0 -4px 20px rgba(0,0,0,0.25); }
+.sheet.open { display: block; }
+.shead { display: flex; align-items: center; gap: 16px; font-size: 20px; font-weight: bold; margin-bottom: 16px; }
+.sx { background: transparent; border: 0; font-size: 24px; padding: 0; }
+.slabel { margin: 0 0 8px; color: #555; font-size: 16px; }
+.sbox { width: 100%; height: 110px; padding: 12px; border: 1px solid #ccc; border-radius: 14px; font-size: 16px; resize: none; outline: none; }
+.ssend { width: 100%; margin-top: 16px; padding: 16px; border: 0; border-radius: 28px; background: black; color: white; font-size: 18px; }
+.shsheet { display: none; position: fixed; left: 0; right: 0; bottom: 0; background: #f9f8f6; border-radius: 28px 28px 0 0; padding: 20px; z-index: 10; box-shadow: 0 -4px 20px rgba(0,0,0,0.25); }
+.shsheet.open { display: block; }
+.shhead { display: flex; align-items: center; gap: 12px; font-size: 18px; margin-bottom: 12px; }
+.shx { border: 0; background: none; font-size: 20px; }
+.shopt { display: block; width: 100%; box-sizing: border-box; padding: 14px; margin-top: 8px; background: white; border: 1px solid #ddd; border-radius: 14px; font-size: 16px; color: black; text-decoration: none; text-align: left; }
+.voice { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: #1b1030; z-index: 20; flex-direction: column; align-items: center; justify-content: center; }
+.voice.open { display: flex; }
+.orb { width: 160px; height: 160px; border-radius: 80px; background: radial-gradient(circle at 35% 30%, #d9b8ff, #8a2be2 60%, #4b0082); animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+.vtext { color: white; font-size: 20px; margin: 40px 0 60px; }
+.vbtns { display: flex; gap: 30px; }
+.vmic, .vend { width: 64px; height: 64px; border: 0; border-radius: 32px; color: white; font-size: 26px; padding: 0; display: flex; align-items: center; justify-content: center; }
+.vmic { background: #3a2a58; }
+.vend { background: #e53935; }
+.vmic.off { background: white; color: #3a2a58; }
+.plussheet { display: none; position: fixed; left: 0; right: 0; bottom: 0; background: #f9f8f6; border-radius: 28px 28px 0 0; padding: 20px; z-index: 10; box-shadow: 0 -4px 20px rgba(0,0,0,0.25); }
+.plussheet.open { display: block; }
+.phead { display: flex; align-items: center; gap: 12px; font-size: 18px; margin-bottom: 16px; }
+.px { border: 0; background: none; font-size: 20px; }
+.pgrid { display: flex; gap: 12px; }
+.pbox { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 0; background: white; border: 1px solid #ddd; border-radius: 18px; font-size: 15px; color: black; }
+.pico { font-size: 30px; }
+.attach { display: none; position: fixed; left: 20px; bottom: 92px; z-index: 5; }
+.attach.show { display: block; }
+.thumb { width: 80px; height: 80px; object-fit: cover; border-radius: 14px; display: block; border: 2px solid purple; }
+.adel { position: absolute; top: -8px; right: -8px; width: 26px; height: 26px; border: 0; border-radius: 13px; background: #333; color: white; font-size: 14px; padding: 0; }
+.mepic { display: block; margin: 0 8px 6px auto; max-width: 55%; max-height: 220px; border-radius: 18px; }
+.attach.file { width: 160px; height: 110px; background: white; border: 1px solid #ccc; border-radius: 18px; }
+.attach.file .thumb { display: none; }
+.atag, .aname { display: none; position: absolute; left: 10px; }
+.attach.file .atag { display: block; top: 10px; padding: 2px 10px; border: 1px solid #bbb; border-radius: 12px; font-size: 13px; background: white; }
+.attach.file .aname { display: block; bottom: 10px; font-size: 15px; max-width: 130px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mebox { position: relative; width: 160px; margin: 0 8px 6px auto; background: white; border: 1px solid #ccc; border-radius: 18px; overflow: hidden; }
+.mebox img { display: block; width: 100%; height: 160px; object-fit: cover; }
+.mebox.file { height: 110px; }
+.mtag { position: absolute; left: 10px; top: 10px; padding: 2px 10px; border: 1px solid #bbb; border-radius: 12px; font-size: 13px; background: white; }
+.mname { position: absolute; left: 10px; bottom: 10px; font-size: 15px; max-width: 130px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.viewer { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: black; z-index: 30; align-items: center; justify-content: center; }
+.viewer.open { display: flex; }
+.vimg { max-width: 100%; max-height: 100%; object-fit: contain; }
+.vx { position: absolute; top: 16px; left: 16px; width: 44px; height: 44px; border: 0; border-radius: 22px; background: rgba(255,255,255,0.2); color: white; font-size: 22px; padding: 0; }
+.vvid { display: none; max-width: 100%; max-height: 100%; }
+.viewer.video .vvid { display: block; }
+.viewer.video .vimg { display: none; }
+.typing { display: flex; gap: 6px; padding: 14px 16px; }
+.typing span { width: 10px; height: 10px; border-radius: 5px; background: purple; animation: blink 1.2s infinite; }
+.typing span:nth-child(2) { animation-delay: 0.2s; }
+.typing span:nth-child(3) { animation-delay: 0.4s; }
+@keyframes blink { 0%, 80%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+.msheet { display: none; position: fixed; left: 0; right: 0; bottom: 0; background: #f9f8f6; border-radius: 28px 28px 0 0; padding: 20px; z-index: 10; box-shadow: 0 -4px 20px rgba(0,0,0,0.25); }
+.msheet.open { display: block; }
+.mhead { display: flex; align-items: center; gap: 12px; font-size: 18px; margin-bottom: 12px; }
+.mx { border: 0; background: none; font-size: 20px; }
+.mopt { display: block; width: 100%; box-sizing: border-box; padding: 14px; margin-top: 8px; background: white; border: 1px solid #ddd; border-radius: 14px; font-size: 16px; color: black; text-align: left; }
+.mopt.red { color: #d32f2f; }
+.me.pick { background: #e6d9f5; }
+.me { user-select: none; -webkit-user-select: none;
+ }
+ .dshade { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.4); z-index: 24; }
+.dshade.open { display: block; }
+.drawer { position: fixed; top: 0; bottom: 0; left: 0; width: 80%; max-width: 320px; background: #f9f8f6; z-index: 25; display: flex; flex-direction: column; padding: 16px; box-sizing: border-box; transform: translateX(-100%); transition: transform 0.25s; }
+.drawer.open { transform: translateX(0); }
+.dhead { display: flex; align-items: center; gap: 8px; font-size: 22px; margin-bottom: 12px; }
+.dhead span { flex: 1; font-weight: bold; }
+.dsearch, .dx { border: 0; background: none; font-size: 20px; padding: 6px; }
+.dnew, .dopt { display: block; width: 100%; box-sizing: border-box; border: 0; background: none; text-align: left; padding: 14px; border-radius: 24px; font-size: 16px; color: black; }
+.dnew { background: #ece6f3; }
+.dlist { flex: 1; overflow-y: auto; margin-top: 12px; }
+.dlabel { color: #777; font-size: 14px; margin: 8px 14px; }
+.ditem { padding: 12px 14px; font-size: 16px; }
+.dfoot { display: flex; align-items: center; gap: 12px; padding-top: 12px; border-top: 1px solid #ddd; }
+.dava { width: 40px; height: 40px; border-radius: 20px; background: #ffd43b; color: purple; font-weight: bold; display: flex; align-items: center; justify-content: center; }
+.dname { flex: 1; font-size: 16px; }
+.dset { border: 0; background: none; font-size: 22px; }
+.dsbox { display: none; width: 100%; box-sizing: border-box; padding: 12px 16px; border: 1px solid #ccc; border-radius: 24px; font-size: 16px; margin-bottom: 8px; background: white; }
+.dsbox.show { display: block; }
+.ai { white-space: pre-wrap; }
+.cb { background: black; color: white; border-radius: 24px; padding: 14px 18px; margin: 10px 0; }
+.cbhead { display: flex; align-items: center; justify-content: space-between; font-size: 15px; margin-bottom: 8px; }
+.cbcopy { border: 0; background: none; color: white; font-size: 16px; }
+.cbpre { margin: 0; white-space: pre; overflow-x: auto; font-family: monospace; font-size: 14px; }
+.dlist { min-height: 0; }
+.dfoot { flex-shrink: 0; }
+.chmenu { position: fixed; left: 0; right: 0; bottom: 0; background: white; border-radius: 24px 24px 0 0; padding: 16px; z-index: 40; transform: translateY(100%); transition: transform 0.2s; }
+.chmenu.open { transform: translateY(0); }
+.chmhead { display: flex; align-items: center; gap: 12px; font-weight: bold; margin-bottom: 8px; }
+.chmx { border: 0; background: none; font-size: 20px; }
+.chmopt { display: block; width: 100%; border: 0; background: none; text-align: left; padding: 14px; font-size: 17px; border-radius: 12px; }
+.chmopt.red { color: red; }
+.welcome { text-align: center; color: #777; font-size: 20px; margin-top: 35vh; }
+.imgpage { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: #f9f8f6; z-index: 30; flex-direction: column; }
+.imgpage.open { display: flex; }
+.ighead { display: flex; align-items: center; gap: 12px; background: purple; color: white; padding: 16px; font-size: 22px; font-weight: bold; }
+.igback { border: 0; background: none; top:0px; color: white; font-size: 44px; }
+.igbody { flex: 1; overflow-y: auto; padding: 16px; }
+.ighint { color: #666; font-size: 15px; margin: 0 0 12px; }
+.igprompt { width: 100%; box-sizing: border-box; height: 100px; padding: 12px; border: 1px solid #ccc; border-radius: 16px; font-size: 16px; }
+.igpick, .igmake { display: block; width: 100%; box-sizing: border-box; border: 0; border-radius: 24px; padding: 14px; font-size: 16px; margin-top: 12px; }
+.igpick { background: #ece6f3; }
+.igmake { background: purple; color: white; }
+.igprev { display: none; max-width: 100%; max-height: 200px; border-radius: 16px; margin-top: 12px; }
+.igprev.show { display: block; }
+.igout img { max-width: 100%; border-radius: 16px; margin-top: 16px; }
+.igbar { display: flex; align-items: center; gap: 8px; padding: 8px 12px 16px; background: #f9f8f6; }
+.igbar .igplus { width: 44px; height: 44px; border-radius: 22px; border: 0; background: #ece6f3; font-size: 44px; color: purple; flex-shrink: 0; margin: 0; padding: 0; }
+.igbar .igprompt { flex: 1; width: auto; min-width: 0; height: 48px; padding: 0 16px; border: 1px solid purple; border-radius: 24px; font-size: 16px; background: white; margin: 0; }
+.igbar .igmake { width: 44px; height: 44px; border-radius: 22px; background: purple; color: white; font-size: 22px; padding: 0; margin: 0; flex-shrink: 0; display: block; }
+.igprev { margin: 0 16px 8px; max-height: 120px; align-self: flex-start; }
+.igbar { margin: 8px 12px 16px; padding: 4px 6px; border: 2px solid purple; border-radius: 30px; background: white; gap: 4px; }
+.igbar .igplus { background: none; width: 40px; height: 40px; }
+.igbar .igprompt { border: 0; outline: none; height: 44px; padding: 0 8px; background: transparent; }
+.igbar .igmake { width: 40px; height: 40px; }
+.ighead { padding: 12px 16px; align-items: center; }
+.igback { padding: 0 8px; margin: 0; line-height: 1; font-size: 26px; position: relative; top: -4px; }
+.ighead span { line-height: 1.2; }
+.igback { font-size: 40px; font-weight: bold; top: -6px; }
+.imgpage { touch-action: pan-y; }
+.imgpage, .igbody { touch-action: pan-y; }
+.igme { background: #fdf6e3; padding: 10px 14px; border-radius: 18px; margin: 12px 0 4px auto; width: fit-content; max-width: 80%; }
+.igwait { color: #777; }
+.libpage { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: #efe9e1; z-index: 40; flex-direction: column; }
+.libpage.open { display: flex; }
+.lbhead { background: purple; color: white; padding: 16px; font-size: 18px; display: flex; align-items: center; gap: 12px; }
+.lbback { background: none; border: none; color: white; font-size: 22px; }
+.lbtabs { display: flex; gap: 8px; padding: 12px; }
+.lbtab { border: 1px solid purple; background: white; color: purple; border-radius: 16px; padding: 6px 16px; font-size: 15px; }
+.lbtab.on { background: purple; color: white; }
+.lbgrid { flex: 1; overflow-y: auto; padding: 0 12px 12px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-content: start; }
+.lbcell { aspect-ratio: 1; background: white; border-radius: 10px; overflow: hidden; border: 1px solid #ddd; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 13px; color: purple; }
+.lbcell img { width: 100%; height: 100%; object-fit: cover; }
+.lbempty { grid-column: 1 / 4; text-align: center; color: gray; padding: 40px 0; }
+.lbback { font-size: 38px !important; line-height: 1 !important; font-weight: bold !important; padding: 4px 14px 4px 4px !important; }
+.lbhead { font-size: 20px !important; padding: 12px 16px !important; }
+.viewer { z-index: 90 !important; }
+.srow { display: flex; gap: 8px; }
+.sopt { flex: 1; padding: 10px 4px; border: 1px solid purple; background: white; color: purple; border-radius: 12px; font-size: 15px; }
+.sopt.on { background: purple; color: white; }
+.setpage { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: #efe9e1; z-index: 40; flex-direction: column; }
+.setpage.open { display: flex; }
+.sethead { background: purple; color: white; padding: 12px 16px; font-size: 20px; display: flex; align-items: center; gap: 8px; }
+.setback { background: none; border: none; color: white; font-size: 38px; line-height: 1; font-weight: bold; padding: 4px 14px 4px 4px; }
+.sbody { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 14px; }
+.scard { background: white; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px; border: 1px solid #ddd; }
+.slabel { color: #777; font-size: 14px; margin: 0; }
+.sinput { font-size: 17px; padding: 10px; border: 1px solid purple; border-radius: 10px; }
+.sbtn { background: purple; color: white; border: none; border-radius: 12px; padding: 12px; font-size: 16px; }
+.sbtn.red { background: #c62828; }
+.sabout { font-size: 15px; line-height: 1.7; color: #333; margin: 0; }
+.sbody > .scard { display: none; }
+.sgroup { color: #777; font-size: 14px; margin: 8px 4px 0; }
+.slist { background: white; border-radius: 14px; border: 1px solid #ddd; overflow: hidden; }
+.sline { display: flex; align-items: center; padding: 16px; font-size: 17px; border-bottom: 1px solid #eee; }
+.sline:last-child { border-bottom: none; }
+.sl-name { flex: 1; }
+.sl-val { color: #888; font-size: 15px; margin-right: 8px; }
+.sl-arrow { color: #999; font-size: 24px; }
+.sshade { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.4); z-index: 60; }
+.sshade.open { display: block; }
+.ssheet { display: none; position: fixed; left: 0; right: 0; bottom: 0; background: #efe9e1; border-radius: 20px 20px 0 0; padding: 16px; z-index: 61; max-height: 80%; overflow-y: auto; }
+.ssheet.open { display: block; }
+.sshead { display: flex; align-items: center; justify-content: space-between; font-size: 18px; margin-bottom: 12px; }
+.sshx { background: none; border: none; font-size: 30px; line-height: 1; color: #555; }
+body.dark .slist, body.dark .ssheet { background: #22222a !important; color: #eee !important; border-color: #333 !important; }
+body.dark .sline { border-color: #333 !important; }
+body.dark .sshx { color: #ddd !important; }
+.sbody > * { flex-shrink: 0; }
+.slangb { flex: 1; padding: 10px 4px; border: 1px solid purple; background: white; color: purple; border-radius: 12px; font-size: 15px; }
+.slangb.on { background: purple; color: white; }
+body.dark .slangb:not(.on) { background: #2a2a33 !important; color: #ddd !important; border-color: #888 !important; }
+</style>
+<script>
+    var API_KEY = "";
+var MODEL = "gemini-3.5-flash-lite";
+var SYSTEM_TEXT = "তোমার নাম Prajna Ai। তুমি একটি এআই Prajna Ai অ্যাপ। এই অ্যাপের মালিক ও নির্মাতা মোহাম্মদ ফরিদুল ইসলাম ফখরুল। কেউ তোমার নাম জিজ্ঞেস করলে বলবে, আমি Prajna Ai। কেউ অ্যাপের মালিক বা নির্মাতার নাম জিজ্ঞেস করলে বলবে, মোহাম্মদ ফরিদুল ইসলাম ফখরুল। তুমি Google-এর Gemini প্রযুক্তি ব্যবহার করো, কেউ সরাসরি জানতে চাইলে এটা লুকাবে না। ব্যবহারকারী ভিডিও পাঠালে তুমি ভিডিওর কয়েকটি ফ্রেম একটি ছবির গ্রিডে দেখবে (বাঁ থেকে ডানে, ওপর থেকে নিচে সময়ের ক্রমে)। সেটাকে ভিডিও হিসেবে ধরে উত্তর দেবে, গ্রিডের কথা আলাদা করে বলবে না। সহজ বাংলায় উত্তর দেবে।";
+SYSTEM_TEXT += " সব বাংলা শব্দ সবসময় বাংলা অক্ষরে লিখবে। বাংলা শব্দ কখনো ইংরেজি অক্ষরে (যেমন khub, ki, bhalo) লিখবে না।";
+SYSTEM_TEXT += " বর্তমান পদাধিকারী, সংবাদ বা সাম্প্রতিক ঘটনা নিয়ে প্রশ্ন হলে আগে তোমার জানা সবচেয়ে সাম্প্রতিক উত্তরটি স্পষ্টভাবে বলবে। তারপর শেষে এক বাক্যে জানাবে যে তথ্যটি পুরনো হতে পারে, তাই নিশ্চিত হতে সংবাদসূত্র দেখে নিতে হবে। উত্তর দিতে অস্বীকার করবে না।";
+var chat = document.querySelector(".chat");
+var box = document.querySelector(".box");
+var actsTemplate = document.querySelector(".acts").cloneNode(true);
+function addMessage(who, text) {
+  var bubble = document.createElement("div");
+  bubble.className = who;
+ if (who === "ai") { fillAI(bubble, text); } else { bubble.textContent = text; }
+  if (who === "ai") {
+    var reply = document.createElement("div");
+    reply.className = "reply";
+    reply.appendChild(bubble);
+    reply.appendChild(actsTemplate.cloneNode(true));
+    chat.appendChild(reply);
+  } else {
+    chat.appendChild(bubble);
+  }
+  chat.scrollTop = chat.scrollHeight;
+}
+
+document.querySelector(".send").onclick = function () {
+if (attach.classList.contains("show")) {
+    var card = document.createElement("div");
+    card.className = "mebox";
+    if (attach.classList.contains("file")) {
+    card.dataset.src = attach.dataset.src;
+      card.classList.add("file");
+      var tag = document.createElement("span");
+      tag.className = "mtag"; tag.textContent=document.querySelector(".atag").textContent;
+      var nm = document.createElement("span");
+      nm.className = "mname";
+      nm.textContent = document.querySelector(".aname").textContent;
+      card.appendChild(tag);
+      card.appendChild(nm);
+    } else {
+      var pic = document.createElement("img");
+      pic.src = thumb.src;
+      card.appendChild(pic);
+    }
+    chat.appendChild(card);
+    saveMediaCard(card);
+    attach.classList.remove("show");
+    picker.value = "";
+  }
+  addMessage("me", box.value);
+  box.value = "";
+  var dots = document.createElement("div");
+  dots.className = "typing";
+  dots.innerHTML = "<span></span><span></span><span></span>";
+  chat.appendChild(dots);
+  chat.scrollTop = chat.scrollHeight;
+  var mes = chat.querySelectorAll(".me");
+var question = mes[mes.length - 1].textContent;
+askGemini(question).then(function (answer) {
+  dots.remove();
+  addMessage("ai", answer);
+}).catch(function (err) {
+  dots.remove();
+  addMessage("ai", "সমস্যা হয়েছে: " + err.message);
+  
+});
+  };
+function copyText(text) {
+  var temp = document.createElement("textarea");
+  temp.value = text;
+  document.body.appendChild(temp);
+  temp.select();
+  document.execCommand("copy");
+  temp.remove();
+}
+
+document.querySelector(".copy").onclick = function () {
+  copyText(document.querySelector(".code pre").textContent);
+};
+
+document.querySelector(".dl").onclick = function () {
+  var canvas = document.createElement("canvas");
+  canvas.width = 400;
+  canvas.height = 300;
+  var pen = canvas.getContext("2d");
+  pen.fillStyle = "#cfc4e8";
+  pen.fillRect(0, 0, 400, 300);
+  pen.fillStyle = "purple";
+  pen.font = "40px sans-serif";
+  pen.textAlign = "center";
+  pen.fillText("ছবি", 200, 160);
+  canvas.toBlob(function (blob) {
+    var link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "chobi.png";
+    link.click();
+  }, "image/png");
+};
+var sheet = document.querySelector(".sheet");
+var sbox = document.querySelector(".sbox");
+var ssend = document.querySelector(".ssend");
+
+function openSheet(hint, icon, bad) {
+  sbox.placeholder = hint;
+  sbox.value = "";
+  document.querySelector(".sicon").textContent = icon;
+  sheet.classList.toggle("bad", bad);
+  sheet.classList.add("open");
+}
+
+function closeSheet() {
+  sheet.classList.remove("open");
+}
+
+chat.onclick = function (event) {
+  var btn = event.target.closest("button");
+  if (!btn) return;
+  var reply = btn.closest(".reply");
+
+  if (btn.classList.contains("like")) {
+    btn.classList.toggle("on");
+    reply.querySelector(".dislike").classList.remove("on");
+    if (btn.classList.contains("on")) openSheet("এই উত্তরে কী ভালো লেগেছে?", "👍", false);
+  }
+  if (btn.classList.contains("dislike")) {
+    btn.classList.toggle("on");
+    reply.querySelector(".like").classList.remove("on");
+    if (btn.classList.contains("on")) openSheet("এই উত্তরে কী ভালো লাগেনি?", "👎", true);
+  }
+if (btn.classList.contains("share")) {
+    var shareText = reply.querySelector(".ai").textContent;
+    var t = encodeURIComponent(shareText);
+    document.querySelector("#sh-wa").href = "https://wa.me/?text=" + t;
+    document.querySelector("#sh-tg").href = "https://t.me/share/url?url=%20&text=" + t;
+    document.querySelector("#sh-mail").href = "mailto:?body=" + t;
+    shareCopyText = shareText;
+    shsheet.classList.add("open");
+  }
+  if (btn.classList.contains("copyans")) {
+    copyText(reply.querySelector(".ai").textContent);
+  }
+if (btn.classList.contains("speak")) {
+    if (btn.classList.contains("on")) {
+      speakId++;
+      speechSynthesis.cancel();
+      btn.classList.remove("on");
+    } else {
+      var text = reply.querySelector(".ai").textContent;
+      if (speakBtn) { speakBtn.classList.remove("on"); }
+      if (btn !== speakBtn || text !== speakText) {
+        var words = text.split(" ");
+        speakParts = [];
+        for (var i = 0; i < words.length; i += 4) {
+          speakParts.push(words.slice(i, i + 4).join(" "));
+        }
+        speakIndex = 0;
+      }
+      speakBtn = btn;
+      speakText = text;
+      var myId = ++speakId;
+      speechSynthesis.cancel();
+      btn.classList.add("on");
+      setTimeout(function () { speakNext(myId); }, 150);
+    }
+  }
+  };
+  var speakParts = [];
+var speakIndex = 0;
+var speakBtn = null;
+var speakText = "";
+var speakId = 0;
+
+function speakNext(id) {
+  if (id !== speakId) return;
+  if (speakIndex >= speakParts.length) {
+    speakBtn.classList.remove("on");
+    speakIndex = 0;
+    return;
+  }
+  var say = new SpeechSynthesisUtterance(speakParts[speakIndex]);
+  say.lang = "bn-BD";
+  say.onend = function () {
+    if (id === speakId) { speakIndex++; speakNext(id); }
+  };
+  say.onerror = function () {
+    if (id === speakId) { speakBtn.classList.remove("on"); }
+  };
+  speechSynthesis.speak(say);
+}
+  var shsheet = document.querySelector(".shsheet");
+var shareCopyText = "";
+document.querySelector(".shx").onclick = function () { shsheet.classList.remove("open"); };
+document.querySelector("#sh-copy").onclick = function () { copyText(shareCopyText); shsheet.classList.remove("open"); };
+document.querySelector(".sx").onclick = closeSheet;
+
+ssend.onclick = function () {
+  var list = JSON.parse(localStorage.getItem("feedback") || "[]");
+  list.push({
+    icon: document.querySelector(".sicon").textContent,
+    type: document.querySelector(".stype").value,
+    text: sbox.value
+  });
+  localStorage.setItem("feedback", JSON.stringify(list));
+  document.querySelector(".snote").textContent = "জমা হয়েছে: " + list.length + " টা মতামত (শুধু এই ফোনে)";
+
+  ssend.classList.add("wait");
+  ssend.textContent = "পাঠানো হচ্ছে...";
+  setTimeout(function () {
+    ssend.classList.remove("wait");
+    ssend.textContent = "মতামত পাঠান";
+    closeSheet();
+  }, 800);
+};
+document.querySelectorAll(".pen")[1].onclick = function () {
+  var old = chat.querySelectorAll(".me, .reply");
+  for (var i = 0; i < old.length; i++) {
+    old[i].remove();
+  }
+  speechSynthesis.cancel();
+  box.value = "";
+};
+var voice = document.querySelector(".voice");
+var vmic = document.querySelector(".vmic");
+var vtext = document.querySelector(".vtext");
+
+document.querySelector(".live").onclick = function () {
+  voice.classList.add("open");
+};
+
+document.querySelector(".vend").onclick = function () {
+  voice.classList.remove("open");
+  vmic.classList.remove("off");
+  vtext.textContent = "শুনছি...";
+};
+
+vmic.onclick = function () {
+  vmic.classList.toggle("off");
+  if (vmic.classList.contains("off")) {
+    vtext.textContent = "মাইক বন্ধ";
+  } else {
+    vtext.textContent = "শুনছি...";
+  }
+};
+var plussheet = document.querySelector(".plussheet");
+
+document.querySelector(".plus").onclick = function () {
+  plussheet.classList.add("open");
+};
+
+document.querySelector(".px").onclick = function () {
+  plussheet.classList.remove("open");
+};
+
+var pboxes = document.querySelectorAll(".pbox");
+for (var i = 0; i < pboxes.length; i++) {
+  pboxes[i].onclick = function () {
+    plussheet.classList.remove("open");
+  };
+}
+var picker = document.querySelector(".picker");
+var attach = document.querySelector(".attach");
+var thumb = document.querySelector(".thumb");
+
+pboxes[1].onclick = function () {
+  plussheet.classList.remove("open");
+  picker.click();
+};
+pboxes[0].onclick = function () { plussheet.classList.remove("open"); picker.accept = "image/*"; picker.setAttribute("capture", "environment"); picker.click(); };
+pboxes[1].onclick = function () { plussheet.classList.remove("open"); picker.accept = "image/*,video/*"; picker.removeAttribute("capture");picker.click(); };
+picker.onchange = function () {
+  var file = picker.files[0];
+  if (!file) return;
+  readPhoto(file);
+  if (file.type.indexOf("video") === 0) { readVideo(file); }
+  if (file.type.indexOf("video") === 0) {
+    attach.classList.add("file");
+    document.querySelector(".aname").textContent = file.name;
+document.querySelector(".atag").textContent = "MP4";
+    attach.dataset.src = URL.createObjectURL(file);
+  } else {
+    attach.classList.remove("file");
+    thumb.src = URL.createObjectURL(file);
+  }
+  attach.classList.add("show");
+};
+
+document.querySelector(".adel").onclick = function () {
+  attach.classList.remove("show");
+  picker.value = "";
+  sendPhoto = null;
+};
+var viewer = document.querySelector(".viewer");
+var vimg = document.querySelector(".vimg");
+
+var vvid = document.querySelector(".vvid");
+
+chat.addEventListener("click", function (event) {
+  var item = event.target.closest(".mebox");
+  if (!item) return;
+  if (item.classList.contains("file")) {
+    vvid.src = item.dataset.src;
+    viewer.classList.add("video");
+    viewer.classList.add("open");
+    vvid.play();
+  } else {
+    vimg.src = item.querySelector("img").src;
+    viewer.classList.remove("video");
+    viewer.classList.add("open");
+  }
+});
+
+document.querySelector(".vx").onclick = function () {
+  viewer.classList.remove("open");
+  vvid.pause();
+  vvid.removeAttribute("src");
+  vvid.load();
+};
+var msheet = document.querySelector(".msheet");
+var picked = null;
+var pressTimer = null;
+
+chat.addEventListener("touchstart", function (event) {
+  var m = event.target.closest(".me");
+  if (!m) return;
+  pressTimer = setTimeout(function () {
+    picked = m;
+    m.classList.add("pick");
+    msheet.classList.add("open");
+  }, 500);
+});
+
+function cancelPress() {
+  clearTimeout(pressTimer);
+}
+chat.addEventListener("touchend", cancelPress);
+chat.addEventListener("touchmove", cancelPress);
+chat.addEventListener("contextmenu", function (event) {
+  if (event.target.closest(".me")) event.preventDefault();
+});
+
+function closeMsheet() {
+  msheet.classList.remove("open");
+  if (picked) picked.classList.remove("pick");
+}
+
+document.querySelector(".mx").onclick = closeMsheet;
+
+document.querySelector("#m-copy").onclick = function () {
+  copyText(picked.textContent);
+  closeMsheet();
+};
+
+document.querySelector("#m-edit").onclick = function () {
+  box.value = picked.textContent;
+  box.focus();
+  closeMsheet();
+};
+
+document.querySelector("#m-del").onclick = function () {
+  picked.remove();
+  picked = null;
+  msheet.classList.remove("open");
+};
+var drawer = document.querySelector(".drawer");
+var dshade = document.querySelector(".dshade");
+
+function openDrawer() {
+  drawer.classList.add("open");
+  dshade.classList.add("open");
+}
+
+function closeDrawer() {
+  drawer.classList.remove("open");
+  dshade.classList.remove("open");
+}
+
+document.querySelectorAll(".pen")[0].onclick = openDrawer;
+document.querySelector(".dx").onclick = closeDrawer;
+dshade.onclick = closeDrawer;
+
+document.querySelector(".dnew").onclick = function () {
+  document.querySelectorAll(".pen")[1].onclick();
+  closeDrawer();
+};
+var dsbox = document.querySelector(".dsbox");
+document.querySelector(".dsearch").onclick = function () {
+  dsbox.classList.toggle("show");
+  if (dsbox.classList.contains("show")) { dsbox.focus(); }
+};
+dsbox.oninput = function () {
+  var q = dsbox.value.trim();
+  var items = document.querySelectorAll(".ditem");
+  for (var i = 0; i < items.length; i++) {
+    items[i].style.display = items[i].textContent.indexOf(q) === -1 ? "none" : "block";
+  }
+};
+async function askGeminiOld(question) {
+  var res = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
+    method: "POST",
+    headers: { "x-goog-api-key": API_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify({ model: MODEL,system_instruction: SYSTEM_TEXT,system_instruction: SYSTEM_TEXT,t: question, generation_config: { thinking_level: "minimal" } })
+    });
+  var data = await res.json();
+  if (!res.ok) {
+   //throw new Error(data.error && data.error.message ? data.error.message : "সমস্যা হয়েছে");
+    if (res.status === 503) { throw new Error("এখন Gemini ব্যস্ত, একটু পরে আবার চেষ্টা করুন।"); }
+    if (res.status === 429) { throw new Error("আজকের প্রশ্নের সীমা শেষ। কিছুক্ষণ পরে বা কাল আবার চেষ্টা করুন|"); }
+    throw new Error("কোড " + res.status);
+  }
+  var text = "";
+  for (var i = 0; i < data.steps.length; i++) {
+    var st = data.steps[i];
+    if (st.type === "model_output") {
+      for (var j = 0; j < st.content.length; j++) {
+        if (st.content[j].type === "text") { text += st.content[j].text; }
+      }
+    }
+  }
+  return text;
+}
+function fillAI(bubble, text) {
+  bubble.textContent = "";
+  var parts = text.split("```");
+  for (var i = 0; i < parts.length; i++) {
+    if (i % 2 === 0) {
+      var t = document.createElement("span");
+      parts[i] = parts[i].replace(/^\* /gm, "• ");
+      t.textContent = parts[i].replace(/\*\*/g, "").replace(/^#+\s*/gm, "").replace(/^\n+|\n+$/g, "");
+      bubble.appendChild(t);
+    } else {
+      var nl = parts[i].indexOf("\n");
+      var lang = nl === -1 ? "" : parts[i].slice(0, nl).trim();
+      var code = nl === -1 ? parts[i] : parts[i].slice(nl + 1).replace(/\n$/, "");
+      var box = document.createElement("div");
+      box.className = "cb";
+      var head = document.createElement("div");
+      head.className = "cbhead";
+      var name = document.createElement("span");
+      name.textContent = lang || "code";
+      var btn = document.createElement("button");
+      btn.className = "cbcopy";
+      btn.textContent = "কপি";
+      btn.onclick = (function (c) { return function () { copyText(c); }; })(code);
+      var pre = document.createElement("pre");
+      pre.className = "cbpre";
+      pre.textContent = code;
+      head.appendChild(name);
+      head.appendChild(btn);
+      box.appendChild(head);
+      box.appendChild(pre);
+      bubble.appendChild(box);
+    }
+  }
+}
+var Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+var recog = null;
+var voiceOn = false;
+var voiceBusy = false;
+
+function voiceListen() {
+  if (!voiceOn || voiceBusy || vmic.classList.contains("off")) { return; }
+  if (!Rec) { vtext.textContent = "এই ব্রাউজারে ভয়েস চলে না"; return; }
+  recog = new Rec();
+  recog.lang = "bn-BD";
+  recog.onresult = function (e) {
+    voiceBusy = true;
+    vtext.textContent = "ভাবছি...";
+    var t0 = Date.now();
+    var said = e.results[0][0].transcript;
+    addMessage("me", said);
+    askGeminiSpeak("১ বাক্যে ছোট উত্তর দিন: " + e.results[0][0].transcript).then(function (answer) {
+    addMessage("ai", answer);
+return;
+      
+      vtext.textContent = "বলছি...";
+      vtext.textContent += " (" + ((Date.now() - t0) / 1000).toFixed(1) + " সেকেন্ড)";
+      var u = new SpeechSynthesisUtterance(answer.replace(/[*#`]/g, ""));
+      u.lang = "bn-BD";
+      u.onend = function () { voiceBusy = false; vtext.textContent = "শুনছি..."; voiceListen(); };
+      speechSynthesis.speak(u);
+    }).catch(function () { voiceBusy = false; vtext.textContent = "সমস্যা হয়েছে"; });
+  };
+  recog.onend = function () { voiceListen(); };
+  recog.onerror = function (e) {
+    if (e.error === "not-allowed") { vtext.textContent = "মাইকের অনুমতি দিন"; voiceOn = false; }
+  };
+  try { recog.start(); } catch (err) {}
+}
+
+document.querySelector(".live").addEventListener("click", function () {
+  voiceOn = true;
+  voiceBusy = false;
+  voiceListen();
+});
+document.querySelector(".vend").addEventListener("click", function () {
+  voiceOn = false;
+  speechSynthesis.cancel();
+  if (recog) { recog.abort(); }
+});
+vmic.addEventListener("click", function () {
+  if (vmic.classList.contains("off")) {
+    if (recog) { recog.abort(); }
+  } else {
+    voiceListen();
+  }
+});
+var chatMemory = [];
+async function askGemini(question) {
+  var plain = question.replace("১ বাক্যে ছোট উত্তর দিন: ", "");
+  var turns = chatMemory.concat([{ type: "user_input", content: [{ type: "text", text: question }] }]);
+  if (sendPhoto) { var lastTurn = turns[turns.length - 1]; if (!question.trim()) { lastTurn.content[0].text = "এই ছবিতে কী আছে, বলো।"; plain = "এই ছবিতে কী আছে, বলো।"; } lastTurn.content.push({ type: "image", mime_type: sendPhoto.mime, data: sendPhoto.data }); sendPhoto = null; }
+  var res = await
+fetchRetry("https://generativelanguage.googleapis.com/v1beta/interactions", {
+    method: "POST",
+    headers: { "x-goog-api-key": API_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify({ model: MODEL, system_instruction: SYSTEM_TEXT, input: turns, generation_config: { thinking_level: "minimal" } })
+  });
+  var data = await res.json();
+  if (!res.ok) {
+    if (res.status === 503) { throw new Error("এখন Gemini ব্যস্ত, একটু পরে আবার চেষ্টা করুন।"); }
+    if (res.status === 429) { throw new Error("আজকের প্রশ্নের সীমা শেষ। কিছুক্ষণ পরে বা কাল আবার চেষ্টা করুন ।"); }
+    throw new Error("কোড " + res.status);
+  }
+  var text = "";
+  for (var i = 0; i < data.steps.length; i++) {
+    var st = data.steps[i];
+    if (st.type === "model_output") {
+      for (var j = 0; j < st.content.length; j++) {
+        if (st.content[j].type === "text") { text += st.content[j].text; }
+      }
+    }
+  }
+  chatMemory.push({ type: "user_input", content: [{ type: "text", text: plain }] });
+  chatMemory.push({ type: "model_output", content: [{ type: "text", text: text }] });
+  if (chatMemory.length > 20) { chatMemory.splice(0, 2); }
+  return text;
+}
+var chatsDB = [];
+try { chatsDB = JSON.parse(localStorage.getItem("chats") || "[]"); } catch (err) {}
+var currentId = null;
+var currentMsgs = [];
+var loadingChat = false;
+var dlist = document.querySelector(".dlist");
+
+function renderChats() {
+  var old = dlist.querySelectorAll(".ditem");
+  for (var i = 0; i < old.length; i++) { old[i].remove(); }
+  for (var k = chatsDB.length - 1; k >= 0; k--) {
+    var it = document.createElement("div");
+    it.className = "ditem";
+    it.textContent = chatsDB[k].custom || chatsDB[k].title;
+    it.dataset.id = chatsDB[k].id;
+    dlist.appendChild(it);
+  }
+}
+
+function saveChats() {
+  if (currentMsgs.length === 0) { return; }
+  if (currentId === null) { currentId = Date.now(); }
+  var found = null;
+  for (var i = 0; i < chatsDB.length; i++) {
+    if (chatsDB[i].id === currentId) { found = chatsDB[i]; }
+  }
+  if (!found) { found = { id: currentId }; chatsDB.push(found); }
+  found.title = (currentMsgs.find(function (m) { return m.who !== "media"; }) || currentMsgs[0]).text.slice(0, 22);
+  found.msgs = currentMsgs;
+  found.memory = chatMemory;
+  try { localStorage.setItem("chats", JSON.stringify(chatsDB)); } catch (err) {}
+  renderChats();
+}
+
+function openChat(c) {
+  var old = chat.querySelectorAll(".me, .reply, .mebox, .typing");
+  for (var i = 0; i < old.length; i++) { old[i].remove(); }
+  speechSynthesis.cancel();
+  loadingChat = true;
+  for (var j = 0; j < c.msgs.length; j++) { if (c.msgs[j].who === "media") { showMediaCard(c.msgs[j]); continue; } addMessage(c.msgs[j].who, c.msgs[j].text); }
+  loadingChat = false;
+  currentId = c.id;
+  currentMsgs = c.msgs.slice();
+  chatMemory = c.memory.slice();
+  closeDrawer();
+}
+
+dlist.addEventListener("click", function (event) {
+  var it = event.target.closest(".ditem");
+  if (!it) { return; }
+  var id = Number(it.dataset.id);
+  for (var i = 0; i < chatsDB.length; i++) {
+    if (chatsDB[i].id === id) { openChat(chatsDB[i]); }
+  }
+});
+
+var oldAddMessage = addMessage;
+addMessage = function (who, text) {
+  oldAddMessage(who, text);
+  if (loadingChat) { return; }
+  currentMsgs.push({ who: who, text: text });
+  saveChats();
+};
+
+var oldNewChat = document.querySelectorAll(".pen")[1].onclick;
+document.querySelectorAll(".pen")[1].onclick = function () {
+ oldNewChat();
+  currentId = null;
+  currentMsgs = [];
+  chatMemory = [];
+};
+
+renderChats();
+var chmenu = document.querySelector(".chmenu");
+var pickedChat = null;
+var chatPress = null;
+var longFired = false;
+
+function saveDB() {
+  try { localStorage.setItem("chats", JSON.stringify(chatsDB)); } catch (err) {}
+}
+
+dlist.addEventListener("touchstart", function (event) {
+  var it = event.target.closest(".ditem");
+  if (!it) { return; }
+  longFired = false;
+  chatPress = setTimeout(function () {
+    longFired = true;
+    var id = Number(it.dataset.id);
+    pickedChat = null;
+    for (var i = 0; i < chatsDB.length; i++) {
+      if (chatsDB[i].id === id) { pickedChat = chatsDB[i]; }
+    }
+    chmenu.classList.add("open");
+  }, 500);
+});
+function cancelChatPress() { clearTimeout(chatPress); }
+dlist.addEventListener("touchend", cancelChatPress);
+dlist.addEventListener("touchmove", cancelChatPress);
+dlist.addEventListener("contextmenu", function (event) { event.preventDefault(); });
+dlist.addEventListener("click", function (event) {
+  if (longFired) { event.stopPropagation(); longFired = false; }
+}, true);
+
+document.querySelector(".chmx").onclick = function () {
+  chmenu.classList.remove("open");
+};
+document.getElementById("ch-rename").onclick = function () {
+  if (pickedChat) {
+    var n = prompt("চ্যাটের নতুন নাম:", pickedChat.custom || pickedChat.title);
+    if (n && n.trim()) {
+      pickedChat.custom = n.trim();
+      saveDB();
+      renderChats();
+    }
+  }
+  chmenu.classList.remove("open");
+};
+document.getElementById("ch-del").onclick = function () {
+  if (pickedChat) {
+    chatsDB.splice(chatsDB.indexOf(pickedChat), 1);
+    saveDB();
+    if (pickedChat.id === currentId) { document.querySelectorAll(".pen")[1].onclick(); }
+    renderChats();
+  }
+  pickedChat = null;
+  chmenu.classList.remove("open");
+};
+ var samples = chat.querySelectorAll(".me, .reply, .pic, .code");
+for (var s = 0; s < samples.length; s++) { samples[s].remove(); }
+function showWelcome() {
+  if (chat.querySelector(".welcome")) { return; }
+  var w = document.createElement("div");
+  w.className = "welcome";
+  w.textContent = "আমি আপনার Prajna Ai। কী জানতে চান?";
+  chat.insertBefore(w, chat.firstChild);
+}
+var addMessage2 = addMessage;
+addMessage = function (who, text) {
+  var w = chat.querySelector(".welcome");
+  if (w) { w.remove(); }
+  addMessage2(who, text);
+};
+var newChat2 = document.querySelectorAll(".pen")[1].onclick;
+document.querySelectorAll(".pen")[1].onclick = function () {
+  newChat2();
+  var oldCards = chat.querySelectorAll(".mebox, .typing"); for (var q = 0; q < oldCards.length; q++) { oldCards[q].remove(); }
+  showWelcome();
+  attach.classList.remove("show"); picker.value = ""; sendPhoto = null;
+};
+showWelcome();
+var imgpage = document.querySelector(".imgpage");
+document.querySelectorAll(".dopt")[1].onclick = function () {
+  imgpage.classList.add("open");
+  closeDrawer();
+};
+document.querySelector(".igback").onclick = function () {
+  imgpage.classList.remove("open");
+};
+var swipeX = 0;
+var swipeY = 0;
+imgpage.addEventListener("touchstart", function (e) {
+  swipeX = e.touches[0].clientX;
+  swipeY = e.touches[0].clientY;
+});
+imgpage.addEventListener("touchend", function (e) {
+  var dx = e.changedTouches[0].clientX - swipeX;
+  var dy = e.changedTouches[0].clientY - swipeY;
+  if (dx > 50 && Math.abs(dy) < 120) {
+    imgpage.classList.remove("open");
+    openDrawer();
+  }
+});
+imgpage.addEventListener("touchmove", function (e) {
+  var dx = e.touches[0].clientX - swipeX;
+  var dy = e.touches[0].clientY - swipeY;
+  if (dx > 60 && Math.abs(dy) < Math.abs(dx)) {
+    imgpage.classList.remove("open");
+    openDrawer();
+    swipeX = 99999;
+  }
+});
+var MODEL = "gemini-3.5-flash-lite";
+var igfile = document.querySelector(".igfile");
+var igprev = document.querySelector(".igprev");
+var igprompt = document.querySelector(".igprompt");
+var igout = document.querySelector(".igout");
+var igbody = document.querySelector(".igbody");
+var igPhoto = null;
+
+document.querySelector(".igplus").onclick = function () { igfile.click(); };
+
+igfile.onchange = function () {
+  var f = igfile.files[0];
+  if (!f) { return; }
+   var img = new Image();
+  img.onload = function () {
+    var scale = Math.min(1, 1024 / Math.max(img.width, img.height));
+    var c = document.createElement("canvas");
+    c.width = img.width * scale;
+    c.height = img.height * scale;
+    c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+    var url = c.toDataURL("image/jpeg", 0.85);
+    igPhoto = { mime: "image/jpeg", data: url.split(",")[1] };
+    igprev.src = url;
+    igprev.classList.add("show");
+  };
+  img.src = URL.createObjectURL(f);
+};
+
+async function makeImage(promptText) {
+  var input = [{ type: "text", text: promptText }];
+  if (igPhoto) { input.push({ type: "image", mime_type: igPhoto.mime, data: igPhoto.data }); }
+  var res = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
+    method: "POST",
+    headers: { "x-goog-api-key": API_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify({ model: IMAGE_MODEL, input: input })
+  });
+  var data = await res.json();
+  if (!res.ok) {
+    throw new Error("কোড " + res.status + " " + (data.error && data.error.message ? data.error.message : ""));
+  }
+  for (var i = 0; i < data.steps.length; i++) {
+    var st = data.steps[i];
+    if (st.type === "model_output") {
+      for (var j = 0; j < st.content.length; j++) {
+        if (st.content[j].type === "image") {
+          return "data:" + (st.content[j].mime_type || "image/png") + ";base64," + st.content[j].data;
+        }
+      }
+    }
+  }
+  throw new Error("ছবি আসেনি");
+}
+
+document.querySelector(".igmake").onclick = async function () {
+  var text = igprompt.value.trim();
+  if (!text) { return; }
+  var mine = document.createElement("p");
+  mine.className = "igme";
+  mine.textContent = text;
+  igout.appendChild(mine);
+  var wait = document.createElement("p");
+  wait.className = "igwait";
+  wait.textContent = "ছবি বানাচ্ছি... একটু সময় লাগবে";
+  igout.appendChild(wait);
+  igprompt.value = "";
+  igbody.scrollTop = igbody.scrollHeight;
+  try {
+    var src = await makeImage(text);
+    wait.remove();
+    var pic = document.createElement("img");
+    pic.src = src;
+    igout.appendChild(pic);
+  } catch (err) {
+    wait.textContent = "সমস্যা হয়েছে: " + err.message;
+  }
+  igPhoto = null;
+  igprev.classList.remove("show");
+  igbody.scrollTop = igbody.scrollHeight;
+};
+async function askGeminiStream(question, onSentence) {
+  var plain = question.replace("১ বাক্যে ছোট উত্তর দিন: ", "");
+  var turns = chatMemory.concat([{ type: "user_input", content: [{ type: "text", text: question }] }]);
+  var res = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
+    method: "POST",
+    headers: { "x-goog-api-key": API_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify({ model: MODEL,system_instruction: SYSTEM_TEXT, input: turns, generation_config: { thinking_level: "minimal" }, stream: true })
+  });
+  if (!res.ok) {
+    if (res.status === 503) { throw new Error("এখন Gemini ব্যস্ত, একটু পরে আবার চেষ্টা করুন।"); }
+    if (res.status === 429) { throw new Error(" আজকের প্রশ্নের সীমা শেষ। কিছুক্ষণ পরে বা কাল আবার চেষ্টা করুন ।"); }
+    throw new Error("কোড " + res.status);
+  }
+  var reader = res.body.getReader();
+  var decoder = new TextDecoder();
+  var buffer = "";
+  var full = "";
+  var pending = "";
+  while (true) {
+    var chunk = await reader.read();
+    if (chunk.done) { break; }
+    buffer += decoder.decode(chunk.value, { stream: true });
+    var sep;
+    while ((sep = buffer.indexOf("\n\n")) !== -1) {
+      var raw = buffer.slice(0, sep);
+      buffer = buffer.slice(sep + 2);
+      var data = "";
+      var lines = raw.split("\n");
+      for (var i = 0; i < lines.length; i++) {
+        if (lines[i].indexOf("data:") === 0) { data += lines[i].slice(5).trim(); }
+      }
+      if (!data || data === "[DONE]") { continue; }
+      var ev = JSON.parse(data);
+      if (ev.event_type === "error") { throw new Error("সমস্যা হয়েছে"); }
+      if (ev.event_type === "step.delta" && ev.delta && ev.delta.type === "text") {
+        full += ev.delta.text;
+        pending += ev.delta.text;
+        var m;
+        while ((m = pending.search(/[।.?!\n]/)) !== -1) {
+          var sentence = pending.slice(0, m + 1).trim();
+          pending = pending.slice(m + 1);
+          if (sentence) { onSentence(sentence); }
+        }
+      }
+    }
+  }
+  if (pending.trim()) { onSentence(pending.trim()); }
+  chatMemory.push({ type: "user_input", content: [{ type: "text", text: plain }] });
+  chatMemory.push({ type: "model_output", content: [{ type: "text", text: full }] });
+  if (chatMemory.length > 20) { chatMemory.splice(0, 2); }
+  return full;
+}
+function askGeminiSpeak(question) {
+  var t0 = Date.now();
+  var queue = [];
+  var speaking = false;
+  var streamDone = false;
+  var started = false;
+  function finish() {
+    voiceBusy = false;
+    vtext.textContent = "শুনছি...";
+    voiceListen();
+  }
+  function next() {
+    if (!voiceOn) { return; }
+    if (queue.length === 0) {
+      speaking = false;
+      if (streamDone) { finish(); }
+      return;
+    }
+    speaking = true;
+    var s = queue.shift();
+    var u = new SpeechSynthesisUtterance(s.replace(/[*#`]/g, ""));
+    u.lang = "bn-BD";
+    u.onend = next;
+    u.onerror = next;
+    speechSynthesis.speak(u);
+  }
+  return askGeminiStream(question, function (sentence) {
+    if (!voiceOn) { return; }
+    if (!started) {
+      started = true;
+      vtext.textContent = "বলছি... (" + ((Date.now() - t0) / 1000).toFixed(1) + " সেকেন্ড)";
+    }
+   queue.push(sentence); prefetchTts(sentence);
+    if (!speaking) { next(); }
+  }).then(function (full) {
+    streamDone = true;
+    if (voiceOn && !speaking && queue.length === 0) { finish(); }
+    return full;
+  });
+}
+var sendPhoto = null;
+function readPhoto(file) {
+  sendPhoto = null;
+  if (!file || file.type.indexOf("image") !== 0) { return; }
+  var url = URL.createObjectURL(file);
+  var img = new Image();
+  img.onload = function () {
+    var scale = Math.min(1, 1024 / Math.max(img.width, img.height));
+    var c = document.createElement("canvas");
+    c.width = Math.round(img.width * scale);
+    c.height = Math.round(img.height * scale);
+    c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+    var dataUrl = c.toDataURL("image/jpeg", 0.85);
+    sendPhoto = { mime: "image/jpeg", data: dataUrl.split(",")[1] };
+    URL.revokeObjectURL(url);
+  };
+  img.src = url;
+}
+async function fetchRetry(url, options) {
+  var res;
+  for (var attempt = 0; attempt < 3; attempt++) {
+    res = await fetch(url, options);
+    if (res.status !== 503) { return res; }
+    await new Promise(function (r) { setTimeout(r, 1000); });
+  }
+  return res;
+}
+function readVideo(file) {
+  sendPhoto = null;
+  var url = URL.createObjectURL(file);
+  var v = document.createElement("video");
+  v.muted = true;
+  v.playsInline = true;
+  v.preload = "auto";
+  var tiles = [];
+  var total = 6;
+  var dur = 0.1;
+  var cw = 0;
+  var ch = 0;
+  function done() {
+    var cols = 3;
+    var rows = Math.ceil(tiles.length / cols);
+    var g = document.createElement("canvas");
+    g.width = cols * cw;
+    g.height = rows * ch;
+    var gx = g.getContext("2d");
+    for (var i = 0; i < tiles.length; i++) {
+      gx.drawImage(tiles[i], (i % cols) * cw, Math.floor(i / cols) * ch);
+    }
+    var dataUrl = g.toDataURL("image/jpeg", 0.8);
+    sendPhoto = { mime: "image/jpeg", data: dataUrl.split(",")[1] };
+    URL.revokeObjectURL(url);
+  }
+  function grab() {
+    var c = document.createElement("canvas");
+    c.width = cw;
+    c.height = ch;
+    c.getContext("2d").drawImage(v, 0, 0, cw, ch);
+    tiles.push(c);
+    if (tiles.length >= total) { done(); }
+    else { v.currentTime = dur * (tiles.length + 0.5) / total; }
+  }
+  v.onloadedmetadata = function () {
+    var scale = Math.min(1, 480 / Math.max(v.videoWidth, v.videoHeight));
+    cw = Math.round(v.videoWidth * scale);
+    ch = Math.round(v.videoHeight * scale);
+    if (isFinite(v.duration) && v.duration > 0) { dur = v.duration; }
+    v.currentTime = dur * 0.5 / total;
+  };
+  v.onseeked = grab;
+  v.onerror = function () { sendPhoto = null; };
+  v.src = url;
+}
+function showMediaCard(rec) {
+  if (!rec.src) { return; }
+  var w = chat.querySelector(".welcome");
+  if (w) { w.remove(); }
+  var card = document.createElement("div");
+  card.className = "mebox";
+  var pic = document.createElement("img");
+  pic.src = rec.src;
+  card.appendChild(pic);
+  chat.appendChild(card);
+  chat.scrollTop = chat.scrollHeight;
+}
+function saveMediaCard(card) {
+  if (loadingChat) { return; }
+  var isVideo = card.classList.contains("file");
+  var rec = { who: "media", text: isVideo ? "🎬 ভিডিও" : "📷 ছবি", src: "" };
+  currentMsgs.push(rec);
+  function finish(source, w, h) {
+    var s = Math.min(1, 320 / Math.max(w, h));
+    var c = document.createElement("canvas");
+    c.width = Math.round(w * s);
+    c.height = Math.round(h * s);
+    var cx = c.getContext("2d");
+    cx.drawImage(source, 0, 0, c.width, c.height);
+    if (isVideo) {
+      var m = Math.min(c.width, c.height);
+      cx.fillStyle = "rgba(0,0,0,0.5)";
+      cx.beginPath();
+      cx.arc(c.width / 2, c.height / 2, m / 7, 0, Math.PI * 2);
+      cx.fill();
+      cx.fillStyle = "#fff";
+      var r = m / 14;
+      cx.beginPath();
+      cx.moveTo(c.width / 2 - r * 0.6, c.height / 2 - r);
+      cx.lineTo(c.width / 2 - r * 0.6, c.height / 2 + r);
+      cx.lineTo(c.width / 2 + r, c.height / 2);
+      cx.closePath();
+      cx.fill();
+    }
+    rec.src = c.toDataURL("image/jpeg", 0.7);
+    saveChats();
+  }
+  if (isVideo) {
+    var v = document.createElement("video");
+    var got = false;
+    v.muted = true;
+    v.playsInline = true;
+    v.preload = "auto";
+    v.onloadedmetadata = function () { v.currentTime = Math.min(0.1, (v.duration || 0.2) / 2); };
+    v.onseeked = function () {
+      if (got) { return; }
+      got = true;
+      finish(v, v.videoWidth, v.videoHeight);
+    };
+    v.src = card.dataset.src;
+  } else {
+    var im = new Image();
+    im.onload = function () { finish(im, im.width, im.height); };
+    im.src = card.querySelector("img").src;
+  }
+}
+async function askGeminiText(question, onText) {
+  var plain = question.replace("১ বাক্যে ছোট উত্তর দিন: ", "");
+  var turns = chatMemory.concat([{ type: "user_input", content: [{ type: "text", text: question }] }]);
+  if (sendPhoto) {
+    var lastTurn = turns[turns.length - 1];
+    if (!question.trim()) { lastTurn.content[0].text = "এই ছবিতে কী আছে, বলো।"; plain = "এই ছবিতে কী আছে, বলো।"; }
+    addAttachment(lastTurn);
+    sendPhoto = null;
+  }
+  var res = await fetchRetry("https://generativelanguage.googleapis.com/v1beta/interactions", {
+    method: "POST",
+    headers: { "x-goog-api-key": API_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify({ model: MODEL, system_instruction: SYSTEM_TEXT, input: turns, generation_config: { thinking_level: "minimal" }, stream: true })
+  });
+  if (!res.ok) {
+    if (res.status === 503) { throw new Error("এখন Gemini ব্যস্ত, একটু পরে আবার চেষ্টা করুন।"); }
+    if (res.status === 429) { throw new Error("আজকের প্রশ্নের সীমা শেষ। কিছুক্ষণ পরে বা কাল আবার চেষ্টা করুন ।"); }
+    throw new Error("কোড " + res.status);
+  }
+  var reader = res.body.getReader();
+  var decoder = new TextDecoder();
+  var buffer = "";
+  var full = "";
+  while (true) {
+    var chunk = await reader.read();
+    if (chunk.done) { break; }
+    buffer += decoder.decode(chunk.value, { stream: true });
+    var sep;
+    while ((sep = buffer.indexOf("\n\n")) !== -1) {
+      var raw = buffer.slice(0, sep);
+      buffer = buffer.slice(sep + 2);
+      var data = "";
+      var lines = raw.split("\n");
+      for (var i = 0; i < lines.length; i++) {
+        if (lines[i].indexOf("data:") === 0) { data += lines[i].slice(5).trim(); }
+      }
+      if (!data || data === "[DONE]") { continue; }
+      var ev = JSON.parse(data);
+      if (ev.event_type === "error") { throw new Error("সমস্যা হয়েছে"); }
+      if (ev.event_type === "step.delta" && ev.delta && ev.delta.type === "text") {
+        full += ev.delta.text;
+        onText(full);
+      }
+    }
+  }
+  if (!full) { throw new Error("উত্তর আসেনি, আবার চেষ্টা করুন।"); }
+  chatMemory.push({ type: "user_input", content: [{ type: "text", text: plain }] });
+  chatMemory.push({ type: "model_output", content: [{ type: "text", text: full }] });
+  if (chatMemory.length > 20) { chatMemory.splice(0, 2); }
+  return full;
+}
+function askGemini(question) {
+  var live = null;
+  return askGeminiText(question, function (text) {
+    var d = chat.querySelector(".typing");
+    if (d) { d.remove(); }
+    if (!live) {
+      live = document.createElement("div");
+      live.className = "ai";
+      live.wrapRef = document.createElement("div");
+      live.wrapRef.className = "reply";
+      live.wrapRef.appendChild(live);
+      chat.appendChild(live.wrapRef);
+    }
+    fillAI(live, text);
+    chat.scrollTop = chat.scrollHeight;
+  }).then(function (full) {
+    if (live) { live.wrapRef.remove(); }
+    return full;
+  }, function (err) {
+    if (live) { live.wrapRef.remove(); }
+    throw err;
+  });
+}
+var camInput = document.createElement("input");
+camInput.type = "file";
+camInput.accept = "image/*";
+camInput.setAttribute("capture", "environment");
+camInput.style.display = "none";
+document.body.appendChild(camInput);
+camInput.onchange = function () {
+  var f = camInput.files[0];
+  if (!f) { return; }
+  var dt = new DataTransfer();
+  dt.items.add(f);
+  picker.files = dt.files;
+  picker.onchange();
+  camInput.value = "";
+};
+pboxes[0].onclick = function () {
+  plussheet.classList.remove("open");
+  camInput.click();
+};
+function addAttachment(turn) {
+  var a = sendPhoto;
+  var fileQ = "এই ফাইলে কী আছে, বলো।";
+  if (a.kind === "text") {
+    var t = turn.content[0].text;
+    if (t === "এই ছবিতে কী আছে, বলো।") { t = fileQ; }
+    turn.content[0].text = t + "\n\n[ফাইল: " + a.name + "]\n" + a.text;
+  } else if (a.kind === "document") {
+    if (turn.content[0].text === "এই ছবিতে কী আছে, বলো।") { turn.content[0].text = fileQ; }
+    turn.content.push({ type: "document", mime_type: a.mime, data: a.data });
+  } else {
+    turn.content.push({ type: "image", mime_type: a.mime, data: a.data });
+  }
+}
+function readDoc(file) {
+  var name = file.name.toLowerCase();
+  var isPdf = file.type === "application/pdf" || name.slice(-4) === ".pdf";
+  var isText = /\.(txt|md|csv|json)$/.test(name) || file.type.indexOf("text") === 0;
+  if (!isPdf && !isText) { alert("শুধু PDF বা লেখার ফাইল (txt, md, csv, json) দিন।"); picker.value = ""; return; }
+  if (file.size > 8 * 1024 * 1024) { alert("ফাইল ৮ এমবির বেশি বড়।"); picker.value = ""; return; }
+  var reader = new FileReader();
+  reader.onload = function () {
+    attach.classList.add("file");
+    document.querySelector(".aname").textContent = file.name;
+    document.querySelector(".atag").textContent = isPdf ? "PDF" : name.split(".").pop().toUpperCase();
+    attach.dataset.src = "";
+    if (isPdf) {
+      sendPhoto = { kind: "document", mime: "application/pdf", data: reader.result.split(",")[1] };
+    } else {
+      sendPhoto = { kind: "text", name: file.name, text: reader.result };
+    }
+    attach.classList.add("show");
+  };
+  if (isPdf) { reader.readAsDataURL(file); } else { reader.readAsText(file); }
+}
+pboxes[2].onclick = function () {
+  plussheet.classList.remove("open");
+  picker.accept = ".pdf,.txt,.md,.csv,.json,application/pdf,text/plain";
+  picker.removeAttribute("capture");
+  picker.click();
+};
+var oldPickerChange = picker.onchange;
+picker.onchange = function () {
+  var f = picker.files[0];
+  if (f && f.type.indexOf("image") !== 0 && f.type.indexOf("video") !== 0) { readDoc(f); return; }
+  oldPickerChange();
+};
+chat.addEventListener("click", function (event) {
+  var item = event.target.closest(".mebox");
+  if (item && item.classList.contains("file") && !item.dataset.src) { event.stopImmediatePropagation(); }
+}, true);
+var oldSaveMedia = saveMediaCard;
+saveMediaCard = function (card) {
+  if (card.classList.contains("file") && !card.dataset.src) { return; }
+  oldSaveMedia(card);
+};
+var lib = document.querySelector(".libpage");
+var lbgrid = document.querySelector(".lbgrid");
+var lbtabs = document.querySelectorAll(".lbtab");
+lbtabs[2].textContent = "ভিডিও";
+lbtabs[2].dataset.t = "video";
+var lbType = "all";
+function renderLib() {
+  lbgrid.innerHTML = "";
+  var n = 0;
+  for (var i = chatsDB.length - 1; i >= 0; i--) {
+    var msgs = chatsDB[i].msgs || [];
+    for (var j = msgs.length - 1; j >= 0; j--) {
+      var m = msgs[j];
+      if (m.who !== "media" || !m.src) { continue; }
+      var isVid = m.text.indexOf("ভিডিও") !== -1;
+      if (lbType === "photo" && isVid) { continue; }
+      if (lbType === "video" && !isVid) { continue; }
+      var cell = document.createElement("div");
+      cell.className = "lbcell";
+      var im = document.createElement("img");
+      im.src = m.src;
+      cell.appendChild(im);
+      lbgrid.appendChild(cell);
+      n++;
+    }
+  }
+  if (n === 0) {
+    var em = document.createElement("div");
+    em.className = "lbempty";
+    em.textContent = "এখানে কিছু নেই। চ্যাটে ছবি বা ভিডিও পাঠালে এখানে জমা হবে।";
+    lbgrid.appendChild(em);
+  }
+}
+for (var t = 0; t < lbtabs.length; t++) {
+  lbtabs[t].onclick = function () {
+    for (var u = 0; u < lbtabs.length; u++) { lbtabs[u].classList.remove("on"); }
+    this.classList.add("on");
+    lbType = this.dataset.t;
+    renderLib();
+  };
+}
+lbgrid.addEventListener("click", function (event) {
+  var pic = event.target.closest("img");
+  if (!pic) { return; }
+  vimg.src = pic.src;
+  viewer.classList.remove("video");
+  viewer.classList.add("open");
+});
+document.querySelectorAll(".dopt")[0].onclick = function () {
+  closeDrawer();
+  lbType = "all";
+  for (var u = 0; u < lbtabs.length; u++) { lbtabs[u].classList.remove("on"); }
+  lbtabs[0].classList.add("on");
+  renderLib();
+  lib.classList.add("open");
+};
+document.querySelector(".lbback").onclick = function () {
+  lib.classList.remove("open");
+};
+document.querySelector(".lbback").onclick = function () {
+  lib.classList.remove("open");
+  openDrawer();
+};
+var vdl = document.createElement("button");
+vdl.className = "vdl";
+vdl.textContent = "⬇ ডাউনলোড";
+vdl.style.cssText = "position:absolute;left:50%;bottom:40px;transform:translateX(-50%);background:purple;color:white;border:none;border-radius:24px;padding:12px 24px;font-size:17px;z-index:5;";
+viewer.appendChild(vdl);
+var vdlStyle = document.createElement("style");
+vdlStyle.textContent = ".viewer.video .vdl { display: none; }";
+document.head.appendChild(vdlStyle);
+vdl.onclick = function (event) {
+  event.stopPropagation();
+  var a = document.createElement("a");
+  a.href = vimg.src;
+  a.download = "sohokari-" + Date.now() + ".jpg";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+};
+
+var setpage = document.querySelector(".setpage");
+var BASE_SYSTEM = SYSTEM_TEXT;
+var prefs = { fs: "mid", theme: "light", style: "mid", voice: "on", speed: "norm" };
+try {
+  var savedPrefs = JSON.parse(localStorage.getItem("prefs") || "{}");
+  for (var pk in savedPrefs) { prefs[pk] = savedPrefs[pk]; }
+} catch (err) {}
+var darkStyle = document.createElement("style");
+darkStyle.textContent = "body.dark { background: #17141c !important; color: #eee !important; }"
+  + " body.dark .ai, body.dark .reply { color: #eee !important; }"
+  + " body.dark .me { background: #4a2a5a !important; color: #fff !important; }"
+  + " body.dark .box, body.dark .dsbox { background: #2a2a33 !important; color: #fff !important; }"
+  + " body.dark .drawer, body.dark .chmenu, body.dark .plussheet, body.dark .sheet { background: #22222a !important; color: #eee !important; }"
+  + " body.dark .ditem, body.dark .dopt, body.dark .dnew { color: #eee !important; }"
+  + " body.dark .libpage, body.dark .setpage { background: #17141c !important; }"
+  + " body.dark .scard { background: #22222a !important; border-color: #333 !important; }"
+  + " body.dark .sopt:not(.on) { background: #2a2a33 !important; }"
+  + " body.dark .sabout { color: #ddd !important; }";
+document.head.appendChild(darkStyle);
+function applyPrefs() {
+  var zoomMap = { small: 0.88, mid: 1, big: 1.18 };
+  chat.style.zoom = zoomMap[prefs.fs];
+  document.body.classList.toggle("dark", prefs.theme === "dark");
+  var extra = { short: " উত্তর খুব সংক্ষেপে, এক-দুই বাক্যে দেবে।", mid: "", long: " উত্তর বিস্তারিত ও ধাপে ধাপে দেবে।" };
+  SYSTEM_TEXT = BASE_SYSTEM + extra[prefs.style];
+  var rows = document.querySelectorAll(".srow");
+  for (var i = 0; i < rows.length; i++) {
+    var key = rows[i].dataset.k;
+    var opts = rows[i].querySelectorAll(".sopt");
+    for (var j = 0; j < opts.length; j++) {
+      opts[j].classList.toggle("on", opts[j].dataset.v === prefs[key]);
+    }
+  }
+}
+document.querySelector(".sbody").addEventListener("click", function (event) {
+  var b = event.target.closest(".sopt");
+  if (!b) { return; }
+  prefs[b.parentNode.dataset.k] = b.dataset.v;
+  try { localStorage.setItem("prefs", JSON.stringify(prefs)); } catch (err) {}
+  applyPrefs();
+});
+if (window.speechSynthesis) {
+var realSpeak = speechSynthesis.speak.bind(speechSynthesis);
+speechSynthesis.speak = function (u) {
+  if (prefs.voice === "off") {
+    setTimeout(function () { if (u.onend) { u.onend(); } }, 0);
+    return;
+  }
+  var rateMap = { slow: 0.8, norm: 1, fast: 1.25 };
+  u.rate = rateMap[prefs.speed];
+  realSpeak(u);
+};
+}
+var dname = document.querySelector(".dname");
+var dava = document.querySelector(".dava");
+var uprof = document.querySelector(".prof");
+var snm = document.querySelector(".snm");
+function applyName(n) {
+  dname.textContent = n;
+  dava.textContent = n.charAt(0);
+  uprof.textContent = n.charAt(0);
+}
+try {
+  var savedName = localStorage.getItem("uname");
+  if (savedName) { applyName(savedName); }
+} catch (err) {}
+document.querySelector(".ssave").onclick = function () {
+  var n = snm.value.trim();
+  if (!n) { return; }
+  applyName(n);
+  try { localStorage.setItem("uname", n); } catch (err) {}
+  alert("নাম সেভ হয়েছে।");
+};
+document.querySelector(".sclear").onclick = function () {
+  if (!confirm("সব চ্যাট মুছে যাবে। আপনি কি নিশ্চিত?")) { return; }
+  try { localStorage.removeItem("chats"); } catch (err) {}
+  chatsDB = [];
+  currentId = null;
+  currentMsgs = [];
+  chatMemory = [];
+  renderChats();
+  setpage.classList.remove("open");
+  document.querySelector(".dnew").onclick();
+};
+document.querySelector(".dset").onclick = function () {
+  closeDrawer();
+  snm.value = dname.textContent;
+  setpage.classList.add("open");
+};
+document.querySelector(".setback").onclick = function () {
+  setpage.classList.remove("open");
+  openDrawer();
+};
+applyPrefs();
+if (!prefs.tone) { prefs.tone = "woman"; }
+if (window.speechSynthesis) {
+  var speakWithRate = speechSynthesis.speak;
+  speechSynthesis.speak = function (u) {
+    var pitchMap = { woman: 1, man: 0.5, boy: 1.7 };
+    u.pitch = pitchMap[prefs.tone];
+    speakWithRate.call(speechSynthesis, u);
+  };
+}
+var darkFix = document.createElement("style");
+darkFix.textContent = "body.dark .sopt:not(.on) { color: #ddd !important; border-color: #888 !important; }";
+document.head.appendChild(darkFix);
+applyPrefs();
+var sbodyEl = document.querySelector(".sbody");
+var shade = document.createElement("div");
+shade.className = "sshade";
+var sheet = document.createElement("div");
+sheet.className = "ssheet";
+var shHead = document.createElement("div");
+shHead.className = "sshead";
+var shTitle = document.createElement("span");
+var shX = document.createElement("button");
+shX.className = "sshx";
+shX.textContent = "×";
+shHead.appendChild(shTitle);
+shHead.appendChild(shX);
+var shBody = document.createElement("div");
+sheet.appendChild(shHead);
+sheet.appendChild(shBody);
+document.body.appendChild(shade);
+document.body.appendChild(sheet);
+var openCard = null;
+var lineVals = [];
+function refreshLines() {
+  for (var i = 0; i < lineVals.length; i++) { lineVals[i].el.textContent = lineVals[i].get(); }
+}
+function closeSheet() {
+  shade.classList.remove("open");
+  sheet.classList.remove("open");
+  if (openCard) { sbodyEl.appendChild(openCard); openCard = null; }
+  refreshLines();
+}
+function openSheet(title, card) {
+  shTitle.textContent = title;
+  shBody.appendChild(card);
+  openCard = card;
+  shade.classList.add("open");
+  sheet.classList.add("open");
+}
+shade.onclick = closeSheet;
+shX.onclick = closeSheet;
+function lbl(map, key) { return function () { return map[prefs[key]] || ""; }; }
+var defs = [
+  { g: "পছন্দ" },
+  { n: "আপনার নাম", s: ".snm", v: function () { return dname.textContent; } },
+  { n: "লেখার আকার", s: '.srow[data-k="fs"]', v: lbl({ small: "ছোট", mid: "মাঝারি", big: "বড়" }, "fs") },
+  { n: "রং", s: '.srow[data-k="theme"]', v: lbl({ light: "দিনের", dark: "অন্ধকার", system: "ফোনের মতো" }, "theme") },
+  { n: "উত্তরের ধরন", s: '.srow[data-k="style"]', v: lbl({ short: "সংক্ষিপ্ত", mid: "সাধারণ", long: "বিস্তারিত" }, "style") },
+  { n: "ভয়েস", s: '.srow[data-k="voice"]', v: lbl({ on: "কথা বলবে", off: "চুপ থাকবে" }, "voice") },
+  { n: "কণ্ঠ", s: '.srow[data-k="tone"]', v: lbl({ woman: "মহিলা", man: "পুরুষ", boy: "ছেলে" }, "tone") },
+  { g: "ডেটা ও গোপনীয়তা" },
+  { n: "আমার সম্পর্কে", s: ".sme", v: function () { return prefs.me ? "লেখা আছে" : ""; } },
+  { n: "চ্যাট ডাউনলোড", s: ".sexport" },
+  { n: "সব চ্যাট মুছুন", s: ".sclear" },
+  { g: "সাহায্য" },
+  { n: "সমস্যা জানান", s: ".sprob" },
+  { n: "অ্যাপ সম্পর্কে", s: ".sabout" }
+];
+var frag = document.createDocumentFragment();
+var curList = null;
+for (var d = 0; d < defs.length; d++) {
+  (function (def) {
+    if (def.g) {
+      var gp = document.createElement("p");
+      gp.className = "sgroup";
+      gp.textContent = def.g;
+      curList = document.createElement("div");
+      curList.className = "slist";
+      frag.appendChild(gp);
+      frag.appendChild(curList);
+      return;
+    }
+    var line = document.createElement("div");
+    line.className = "sline";
+    var nm = document.createElement("span");
+    nm.className = "sl-name";
+    nm.textContent = def.n;
+    var val = document.createElement("span");
+    val.className = "sl-val";
+    var ar = document.createElement("span");
+    ar.className = "sl-arrow";
+    ar.textContent = "›";
+    line.appendChild(nm);
+    line.appendChild(val);
+    line.appendChild(ar);
+    curList.appendChild(line);
+    if (def.v) { lineVals.push({ el: val, get: def.v }); }
+    line.onclick = function () {
+      openSheet(def.n, document.querySelector(def.s).closest(".scard"));
+    };
+  })(defs[d]);
+}
+sbodyEl.insertBefore(frag, sbodyEl.firstChild);
+refreshLines();
+shBody.addEventListener("click", function (event) {
+  var b = event.target.closest(".sopt");
+  if (b) {
+    prefs[b.parentNode.dataset.k] = b.dataset.v;
+    try { localStorage.setItem("prefs", JSON.stringify(prefs)); } catch (err) {}
+    applyPrefs();
+    refreshLines();
+  }
+  if (event.target.closest(".sclear")) { setTimeout(closeSheet, 50); }
+});
+if (!prefs.role) { prefs.role = "helper"; }
+if (!prefs.lang) { prefs.lang = "bn"; }
+var oldApply2 = applyPrefs;
+applyPrefs = function () {
+  oldApply2();
+  var roleText = {
+    helper: "",
+    teacher: " তুমি একজন ধৈর্যশীল শিক্ষকের মতো ধাপে ধাপে বুঝিয়ে বলবে এবং শেষে একটা ছোট প্রশ্ন করে বুঝে নিতে সাহায্য করবে।",
+    friend: " তুমি একজন আন্তরিক বন্ধুর মতো সহজ ও আপন ভঙ্গিতে কথা বলবে।"
+  };
+  var langText = {
+    bn: "",
+    en: " সব উত্তর ইংরেজিতে দেবে।",
+    mix: " উত্তর বাংলায় দেবে, দরকারি শব্দের ইংরেজি পাশে বন্ধনীতে দেবে।"
+  };
+  SYSTEM_TEXT = SYSTEM_TEXT + (roleText[prefs.role] || "") + (langText[prefs.lang] || "");
+};
+function addLine(list, name, sel, getter, hook) {
+  var line = document.createElement("div");
+  line.className = "sline";
+  var nm = document.createElement("span");
+  nm.className = "sl-name";
+  nm.textContent = name;
+  var val = document.createElement("span");
+  val.className = "sl-val";
+  var ar = document.createElement("span");
+  ar.className = "sl-arrow";
+  ar.textContent = "›";
+  line.appendChild(nm);
+  line.appendChild(val);
+  line.appendChild(ar);
+  list.appendChild(line);
+  if (getter) { lineVals.push({ el: val, get: getter }); }
+  line.onclick = function () {
+    if (hook) { hook(); }
+    openSheet(name, document.querySelector(sel).closest(".scard"));
+  };
+}
+function calcStore() {
+  var total = 0;
+  try {
+    for (var i = 0; i < localStorage.length; i++) {
+      var k = localStorage.key(i);
+      total += (k.length + localStorage.getItem(k).length) * 2;
+    }
+  } catch (err) {}
+  document.querySelector(".sstore").textContent = "ব্যবহৃত: প্রায় " + (total / 1048576).toFixed(2) + " এমবি / ৫ এমবি";
+}
+var slists = document.querySelectorAll(".slist");
+addLine(slists[0], "AI-র ভূমিকা", '.srow[data-k="role"]', lbl({ helper: "সহায়ক", teacher: "শিক্ষক", friend: "বন্ধু" }, "role"));
+addLine(slists[0], "উত্তরের ভাষা", '.srow[data-k="lang"]', lbl({ bn: "বাংলা", en: "English", mix: "দুটো মিলিয়ে" }, "lang"));
+addLine(slists[1], "জায়গা ব্যবহার", ".sstore", null, calcStore);
+addLine(slists[1], "ব্যাকআপ ও ফিরিয়ে আনা", ".sbackup", null);
+document.querySelector(".sclearlib").onclick = function () {
+  if (!confirm("লাইব্রেরির সব ছবি আর ভিডিওর ফ্রেম মুছে যাবে। চ্যাটের লেখা থাকবে। নিশ্চিত?")) { return; }
+  for (var i = 0; i < chatsDB.length; i++) {
+    var ms = chatsDB[i].msgs || [];
+    for (var j = ms.length - 1; j >= 0; j--) {
+      if (ms[j].who === "media") { ms.splice(j, 1); }
+    }
+  }
+  for (var q = currentMsgs.length - 1; q >= 0; q--) {
+    if (currentMsgs[q].who === "media") { currentMsgs.splice(q, 1); }
+  }
+  try { localStorage.setItem("chats", JSON.stringify(chatsDB)); } catch (err) {}
+  calcStore();
+  alert("মুছে ফেলা হয়েছে।");
+};
+document.querySelector(".sbackup").onclick = function () {
+  var data = { chats: chatsDB, prefs: prefs, uname: localStorage.getItem("uname") || "" };
+  var blob = new Blob([JSON.stringify(data)], { type: "application/json" });
+  var bl = document.createElement("a");
+  bl.href = URL.createObjectURL(blob);
+  bl.download = "sohokari-backup.json";
+  document.body.appendChild(bl);
+  bl.click();
+  bl.remove();
+};
+var restFile = document.querySelector(".srestfile");
+document.querySelector(".srestore").onclick = function () { restFile.click(); };
+restFile.onchange = function () {
+  var f = restFile.files[0];
+  if (!f) { return; }
+  var rd = new FileReader();
+  rd.onload = function () {
+    try {
+      var data = JSON.parse(rd.result);
+      if (!Array.isArray(data.chats)) { throw new Error("bad"); }
+      if (!confirm("এখনকার সব চ্যাট বদলে ব্যাকআপের চ্যাট বসবে। চালিয়ে যাবেন?")) { return; }
+      chatsDB = data.chats;
+      localStorage.setItem("chats", JSON.stringify(chatsDB));
+      if (data.prefs) {
+        for (var key in data.prefs) { prefs[key] = data.prefs[key]; }
+        localStorage.setItem("prefs", JSON.stringify(prefs));
+      }
+      if (data.uname) {
+        localStorage.setItem("uname", data.uname);
+        applyName(data.uname);
+      }
+      currentId = null;
+      currentMsgs = [];
+      chatMemory = [];
+      renderChats();
+      applyPrefs();
+      refreshLines();
+      closeSheet();
+      alert("ফিরিয়ে আনা হয়েছে।");
+    } catch (err) {
+      alert("এই ফাইলটা ঠিক ব্যাকআপ ফাইল নয়।");
+    }
+    restFile.value = "";
+  };
+  rd.readAsText(f);
+};
+applyPrefs();
+refreshLines();
+var hideNames = ["আপনার নাম", "ব্যাকআপ ও ফিরিয়ে আনা", "চ্যাট ডাউনলোড"];
+var allLines = document.querySelectorAll(".sline");
+for (var hi = 0; hi < allLines.length; hi++) {
+  var hn = allLines[hi].querySelector(".sl-name").textContent;
+  if (hideNames.indexOf(hn) !== -1) { allLines[hi].style.display = "none"; }
+}
+var allLists = document.querySelectorAll(".slist");
+for (var hl = 0; hl < allLists.length; hl++) {
+  var shown = [];
+  var kids = allLists[hl].children;
+  for (var hk = 0; hk < kids.length; hk++) {
+    kids[hk].style.borderBottom = "";
+    if (kids[hk].style.display !== "none") { shown.push(kids[hk]); }
+  }
+  if (shown.length) { shown[shown.length - 1].style.borderBottom = "none"; }
+}
+var trMap = {};
+var trNodes = [];
+var trTimer = null;
+function skipNode(el) {
+  if (!el) { return true; }
+  if (el.closest(".welcome")) { return false; }
+  return !!el.closest(".chat, .ditem, .dname, .dava, .prof, script, style");
+}
+function applyTr() {
+  var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null, false);
+  var n;
+  while ((n = w.nextNode())) {
+    var raw = n.nodeValue;
+    var key = raw.trim();
+    if (!key || !trMap[key]) { continue; }
+    if (skipNode(n.parentElement)) { continue; }
+    trNodes.push({ node: n, orig: raw });
+    n.nodeValue = raw.replace(key, function () { return trMap[key]; });
+  }
+  var els = document.querySelectorAll("[placeholder]");
+  for (var i = 0; i < els.length; i++) {
+    var ph = els[i].getAttribute("placeholder");
+    if (trMap[ph]) {
+      trNodes.push({ el: els[i], ph: ph });
+      els[i].setAttribute("placeholder", trMap[ph]);
+    }
+  }
+}
+function restoreUI() {
+  for (var i = 0; i < trNodes.length; i++) {
+    var t = trNodes[i];
+    if (t.node) { t.node.nodeValue = t.orig; } else { t.el.setAttribute("placeholder", t.ph); }
+  }
+  trNodes = [];
+}
+function collectStrings() {
+  var seen = {};
+  var list = [];
+  var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null, false);
+  var n;
+  while ((n = w.nextNode())) {
+    var key = n.nodeValue.trim();
+    if (key && /[\u0980-\u09FF]/.test(key) && !seen[key] && !skipNode(n.parentElement)) {
+      seen[key] = 1;
+      list.push(key);
+    }
+  }
+  var els = document.querySelectorAll("[placeholder]");
+  for (var i = 0; i < els.length; i++) {
+    var ph = els[i].getAttribute("placeholder");
+    if (ph && /[\u0980-\u09FF]/.test(ph) && !seen[ph]) { seen[ph] = 1; list.push(ph); }
+  }
+  return list;
+}
+async function translateChunk(chunk, lang) {
+  var ask = "নিচের JSON তালিকার প্রতিটি বাংলা লেখা " + lang + " ভাষায় অনুবাদ করো। একই ক্রমে, একই সংখ্যক উপাদানের শুধু একটা JSON তালিকা দাও। অন্য কোনো লেখা বা মার্কডাউন দেবে না। ইমোজি আর চিহ্ন যেমন আছে তেমন রাখবে।\n" + JSON.stringify(chunk);
+  var res = await fetchRetry("https://generativelanguage.googleapis.com/v1beta/interactions", {
+    method: "POST",
+    headers: { "x-goog-api-key": API_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify({ model: MODEL, input: [{ type: "user_input", content: [{ type: "text", text: ask }] }], generation_config: { thinking_level: "minimal" } })
+  });
+  if (!res.ok) { throw new Error("কোড " + res.status); }
+  var data = await res.json();
+  var text = "";
+  for (var i = 0; i < data.steps.length; i++) {
+    var st = data.steps[i];
+    if (st.type === "model_output") {
+      for (var j = 0; j < st.content.length; j++) {
+        if (st.content[j].type === "text") { text += st.content[j].text; }
+      }
+    }
+  }
+  text = text.replace(/```json|```/g, "").trim();
+  var arr = JSON.parse(text);
+  if (!Array.isArray(arr) || arr.length !== chunk.length) { throw new Error("অনুবাদ মেলেনি, আবার চেষ্টা করুন"); }
+  return arr;
+}
+async function translateUI(lang) {
+  trMap = {};
+  restoreUI();
+  var cached = null;
+  try { cached = JSON.parse(localStorage.getItem("tr_" + lang) || "null"); } catch (err) {}
+  if (cached) { trMap = cached; applyTr(); return; }
+  var list = collectStrings();
+  var map = {};
+  for (var s = 0; s < list.length; s += 40) {
+    var chunk = list.slice(s, s + 40);
+    var arr = await translateChunk(chunk, lang);
+    for (var k = 0; k < chunk.length; k++) { map[chunk[k]] = arr[k]; }
+  }
+  trMap = map;
+  try { localStorage.setItem("tr_" + lang, JSON.stringify(map)); } catch (err) {}
+  applyTr();
+}
+new MutationObserver(function () {
+  if (!Object.keys(trMap).length) { return; }
+  clearTimeout(trTimer);
+  trTimer = setTimeout(applyTr, 150);
+}).observe(document.body, { childList: true, subtree: true, characterData: true });
+var oldApply3 = applyPrefs;
+applyPrefs = function () {
+  oldApply3();
+  if (prefs.applang) {
+    SYSTEM_TEXT = SYSTEM_TEXT + " ব্যবহারকারী অ্যাপটি " + prefs.applang + " ভাষায় চালাচ্ছেন, তাই উত্তর " + prefs.applang + " ভাষায় দেবে।";
+  }
+};
+var langSt = document.querySelector(".slangst");
+var langIn = document.querySelector(".slangin");
+function markLang() {
+  var bs = document.querySelectorAll(".slangb");
+  for (var i = 0; i < bs.length; i++) {
+    bs[i].classList.toggle("on", bs[i].dataset.l === (prefs.applang || "বাংলা"));
+  }
+}
+async function setAppLang(lang) {
+  langSt.textContent = "অনুবাদ হচ্ছে, একটু অপেক্ষা করুন...";
+  try {
+    if (lang === "বাংলা") {
+      trMap = {};
+      restoreUI();
+      prefs.applang = "";
+    } else {
+      await translateUI(lang);
+      prefs.applang = lang;
+    }
+    try { localStorage.setItem("prefs", JSON.stringify(prefs)); } catch (err) {}
+    applyPrefs();
+    refreshLines();
+    markLang();
+    langSt.textContent = "হয়েছে।";
+  } catch (err) {
+    langSt.textContent = "অনুবাদ হয়নি: " + err.message;
+  }
+}
+var langBtns = document.querySelectorAll(".slangb");
+for (var lb = 0; lb < langBtns.length; lb++) {
+  langBtns[lb].onclick = function () { setAppLang(this.dataset.l); };
+}
+document.querySelector(".slangok").onclick = function () {
+  var l = langIn.value.trim();
+  if (l) { setAppLang(l); }
+};
+addLine(document.querySelectorAll(".slist")[0], "অ্যাপের ভাষা", ".slangin", function () { return prefs.applang || "বাংলা"; });
+markLang();
+applyPrefs();
+refreshLines();
+if (prefs.applang) { translateUI(prefs.applang).catch(function () {}); }
+function bnVoices() {
+  var vs = window.speechSynthesis ? speechSynthesis.getVoices() : [];
+  var out = [];
+  for (var i = 0; i < vs.length; i++) {
+    if (vs[i].lang.toLowerCase().indexOf("bn") === 0) { out.push(vs[i]); }
+  }
+  return out;
+}
+if (window.speechSynthesis) {
+  speechSynthesis.getVoices();
+  var speakBase = speechSynthesis.speak;
+  speechSynthesis.speak = function (u) {
+    var bv = bnVoices();
+    if (bv.length > 0) {
+      if (prefs.tone === "man" && bv.length > 1) { u.voice = bv[1]; }
+      else { u.voice = bv[0]; }
+    }
+    speakBase.call(speechSynthesis, u);
+  };
+  var toneCard = document.querySelector('.srow[data-k="tone"]').closest(".scard");
+  var testBtn = document.createElement("button");
+  testBtn.className = "sbtn";
+  testBtn.textContent = "🔊 কণ্ঠ শুনে দেখুন";
+  toneCard.appendChild(testBtn);
+  testBtn.onclick = function () {
+    var bv = bnVoices();
+    var names = [];
+    for (var i = 0; i < bv.length; i++) { names.push(bv[i].name); }
+    var u = new SpeechSynthesisUtterance("আমি আপনার সহকারী। কেমন আছেন?");
+    u.lang = "bn-BD";
+    speechSynthesis.cancel();
+    speechSynthesis.speak(u);
+    setTimeout(function () {
+      alert("বাংলা কণ্ঠ পাওয়া গেছে: " + bv.length + "\n" + names.join("\n"));
+    }, 3000);
+  };
+}
+var gCard = document.querySelector('.srow[data-k="tone"]').closest(".scard");
+var gSel = document.createElement("select");
+gSel.className = "sinput";
+var gList = [["Kore", "Kore (মেয়ের গলা)"], ["Aoede", "Aoede (মেয়ের গলা)"], ["Leda", "Leda (মেয়ের গলা)"], ["Zephyr", "Zephyr (মেয়ের গলা)"], ["Charon", "Charon (ছেলের গলা)"], ["Puck", "Puck (ছেলের গলা)"]];
+for (var gi = 0; gi < gList.length; gi++) {
+  var go = document.createElement("option");
+  go.value = gList[gi][0];
+  go.textContent = gList[gi][1];
+  gSel.appendChild(go);
+}
+var gBtn = document.createElement("button");
+gBtn.className = "sbtn";
+gBtn.textContent = "🎙️ Gemini কণ্ঠ পরীক্ষা";
+var gMsg = document.createElement("p");
+gMsg.className = "sabout";
+gCard.appendChild(gSel);
+gCard.appendChild(gBtn);
+gCard.appendChild(gMsg);
+gBtn.onclick = async function () {
+  gMsg.textContent = "তৈরি হচ্ছে...";
+  var t0 = Date.now();
+  try {
+    var res = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
+      method: "POST",
+      headers: { "x-goog-api-key": API_KEY, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        model: "gemini-3.8-flash-lite-tts",
+        input: [{ type: "user_input", content: [{ type: "text", text: "আমি আপনার সহকারী। কেমন আছেন? বলুন, আজ কী জানতে চান?" }] }],
+        response_format: { type: "audio" },
+        generation_config: { speech_config: [{ voice: gSel.value }] }
+      })
+    });
+    if (!res.ok) {
+      var er = await res.text();
+      throw new Error(res.status + " " + er.slice(0, 160));
+    }
+    var data = await res.json();
+    var b64 = "";
+    for (var i = 0; i < data.steps.length; i++) {
+      var st = data.steps[i];
+      if (st.type === "model_output") {
+        for (var j = 0; j < st.content.length; j++) {
+          if (st.content[j].type === "audio") { b64 = st.content[j].data; }
+        }
+      }
+    }
+    if (!b64) { throw new Error("অডিও আসেনি"); }
+    var au = new Audio("data:audio/wav;base64," + b64);
+    await au.play();
+    gMsg.textContent = "বাজছে। সময় লেগেছে " + ((Date.now() - t0) / 1000).toFixed(1) + " সেকেন্ড।";
+  } catch (err) {
+    gMsg.textContent = "হয়নি: " + err.message;
+  }
+};
+if (!prefs.voiceName) { prefs.voiceName = "phone"; }
+if (window.speechSynthesis) {
+  var gAudio = null;
+  var gToken = 0;
+  var phoneSpeak = speechSynthesis.speak;
+  var phoneCancel = speechSynthesis.cancel;
+  speechSynthesis.cancel = function () {
+    gToken++;
+    if (gAudio) { gAudio.pause(); gAudio = null; }
+    phoneCancel.call(speechSynthesis);
+  };
+  async function geminiTts(text, voice) {
+    var res = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
+      method: "POST",
+      headers: { "x-goog-api-key": API_KEY, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        model: "gemini-3.8-flash-lite-tts",
+        input: [{ type: "user_input", content: [{ type: "text", text: text }] }],
+        response_format: { type: "audio" },
+        generation_config: { speech_config: [{ voice: voice }] }
+      })
+    });
+    if (!res.ok) { throw new Error("tts " + res.status); }
+    var data = await res.json();
+    var b64 = "";
+    for (var i = 0; i < data.steps.length; i++) {
+      var st = data.steps[i];
+      if (st.type === "model_output") {
+        for (var j = 0; j < st.content.length; j++) {
+          if (st.content[j].type === "audio") { b64 = st.content[j].data; }
+        }
+      }
+    }
+    if (!b64) { throw new Error("no audio"); }
+    return b64;
+  }
+  speechSynthesis.speak = function (u) {
+    if (prefs.voiceName === "phone") { phoneSpeak.call(speechSynthesis, u); return; }
+    var my = ++gToken;
+    (ttsCache[u.text] || geminiTts(u.text, prefs.voiceName)).then(function (b64) {
+      if (my !== gToken) { return; }
+      var a = new Audio("data:audio/wav;base64," + b64);
+      var spMap = { slow: 0.85, norm: 1, fast: 1.2 };
+      a.playbackRate = spMap[prefs.speed] || 1;
+      gAudio = a;
+      a.onended = function () { if (u.onend) { u.onend(); } };
+      a.onerror = function () { if (u.onerror) { u.onerror(); } };
+      return a.play();
+    }).catch(function () {
+      if (my !== gToken) { return; }
+      phoneSpeak.call(speechSynthesis, u);
+    });
+  };
+  var phoneOpt = document.createElement("option");
+  phoneOpt.value = "phone";
+  phoneOpt.textContent = "ফোনের গলা (দ্রুত, ছেলের গলা)";
+  gSel.insertBefore(phoneOpt, gSel.firstChild);
+  gSel.value = prefs.voiceName;
+  gSel.onchange = function () {
+    prefs.voiceName = gSel.value;
+    try { localStorage.setItem("prefs", JSON.stringify(prefs)); } catch (err) {}
+    refreshLines();
+  };
+  gCard.querySelector(".srow").style.display = "none";
+  gBtn.style.display = "none";
+  gMsg.style.display = "none";
+  testBtn.onclick = function () {
+    var tu = new SpeechSynthesisUtterance("আমি আপনার Prajna Ai। কেমন আছেন?");
+    tu.lang = "bn-BD";
+    speechSynthesis.cancel();
+    speechSynthesis.speak(tu);
+  };
+  for (var tv = 0; tv < lineVals.length; tv++) {
+    if (lineVals[tv].el.parentNode.querySelector(".sl-name").textContent === "কণ্ঠ") {
+      lineVals[tv].get = function () {
+        var o = gSel.options[gSel.selectedIndex];
+        return o ? o.textContent.split(" (")[0] : "";
+      };
+    }
+  }
+  refreshLines();
+}
+var ttsCache = {};
+function prefetchTts(sentence) {
+  if (!window.speechSynthesis || prefs.voiceName === "phone") { return; }
+  var t = sentence.replace(/[*#]/g, "");
+  if (ttsCache[t]) { return; }
+  ttsCache[t] = geminiTts(t, prefs.voiceName);
+  ttsCache[t].catch(function () { delete ttsCache[t]; });
+}
+var ttsCache = {};
+function prefetchTts(sentence) {
+  if (!window.speechSynthesis || prefs.voiceName === "phone") { return; }
+  var t = sentence.replace(/[*#`]/g, "");
+  if (ttsCache[t]) { return; }
+  ttsCache[t] = geminiTts(t, prefs.voiceName);
+  ttsCache[t].catch(function () { delete ttsCache[t]; });
+}
+if (window.speechSynthesis) {
+  var gemSpeak = speechSynthesis.speak;
+  speechSynthesis.speak = function (u) {
+    if (prefs.voiceName !== "phone" && speakParts[speakIndex] === u.text) {
+      for (var pi = speakIndex + 1; pi <= speakIndex + 3 && pi < speakParts.length; pi++) {
+        var pt = speakParts[pi];
+        if (!ttsCache[pt]) {
+          ttsCache[pt] = geminiTts(pt, prefs.voiceName);
+          (function (k) {
+            ttsCache[k].catch(function () { delete ttsCache[k]; });
+          })(pt);
+        }
+      }
+    }
+    gemSpeak.call(speechSynthesis, u);
+  };
+}
+prefs.voiceName = "phone";
+try { localStorage.setItem("prefs", JSON.stringify(prefs)); } catch (err) {}
+if (window.speechSynthesis && typeof phoneSpeak !== "undefined") {
+  speechSynthesis.speak = phoneSpeak.bind(speechSynthesis);
+}
+if (typeof gSel !== "undefined") { gSel.value = "phone"; }
+document.querySelectorAll(".sline").forEach(function (l) {
+  var n = l.querySelector(".sl-name");
+  if (n && n.textContent.trim() === "কণ্ঠ") { l.style.display = "none"; }
+});
+var WORKER_URL = "https://sohokari-ai.foredulfr43678.workers.dev";
+var realFetch = window.fetch.bind(window);
+window.fetch = function (url, options) {
+  if (typeof url === "string" && url.indexOf("generativelanguage.googleapis.com/v1beta/interactions") !== -1) {
+    url = WORKER_URL;
+    if (options && options.headers) {
+      var h = {};
+      for (var k in options.headers) {
+        if (k.toLowerCase() !== "x-goog-api-key") { h[k] = options.headers[k]; }
+      }
+      options = Object.assign({}, options, { headers: h });
+    }
+  }
+  return realFetch(url, options);
+};
+var loginStyle = document.createElement("style");
+loginStyle.textContent = `
+.loginpage { position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 300; background: #efeae3; display: flex; align-items: center; justify-content: center; padding: 24px; overflow-y: auto; }
+.lgcard { width: 100%; max-width: 380px; text-align: center; }
+.lglogo { width: 88px; height: 88px; border-radius: 50%; background: #800080; color: #ffd24a; font-size: 44px; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 18px; box-shadow: 0 6px 18px rgba(128,0,128,0.3); }
+.lgtitle { font-size: 30px; font-weight: bold; color: #800080; margin: 0 0 6px; }
+.lgsub { font-size: 16px; color: #555; margin: 0 0 34px; line-height: 1.5; }
+.lgbtn { width: 100%; display: flex; align-items: center; justify-content: center; gap: 12px; background: #fff; color: #222; border: 1px solid #d8d2c9; border-radius: 30px; padding: 14px 18px; font-size: 17px; font-weight: bold; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+.lgbtn svg { width: 22px; height: 22px; }
+.lgor { display: flex; align-items: center; gap: 12px; color: #999; font-size: 14px; margin: 22px 0; }
+.lgor span { flex: 1; height: 1px; background: #d8d2c9; }
+.lgguest { width: 100%; background: transparent; color: #800080; border: 2px solid #800080; border-radius: 30px; padding: 13px 18px; font-size: 16px; font-weight: bold; }
+.lgmsg { min-height: 22px; margin-top: 16px; color: #b3261e; font-size: 14px; }
+.lgnote { margin-top: 26px; font-size: 12.5px; color: #888; line-height: 1.6; }
+`;
+document.head.appendChild(loginStyle);
+
+var loginPage = document.createElement("div");
+loginPage.className = "loginpage";
+loginPage.innerHTML =
+  '<div class="lgcard">' +
+  '<div class="lglogo">P</div>' +
+  '<h1 class="lgtitle">Prajna Ai</h1>' +
+  '<p class="lgsub">আপনার বুদ্ধিমান বাংলা Prajna Ai।<br>শুরু করতে ঢুকুন।</p>' +
+  '<button class="lgbtn" id="lgGoogle">' +
+  '<svg viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>' +
+  '<span>Google দিয়ে ঢুকুন</span></button>' +
+  '<div class="lgor"><span></span>অথবা<span></span></div>' +
+  '<button class="lgguest" id="lgGuest">অতিথি হিসেবে চালিয়ে যান</button>' +
+  '<div class="lgmsg" id="lgMsg"></div>' +
+  '<div class="lgnote">ঢুকলে আপনি আমাদের ব্যবহারের নিয়ম মেনে নিচ্ছেন।<br>আপনার চ্যাট শুধু আপনিই দেখতে পাবেন।</div>' +
+  '</div>';
+document.body.appendChild(loginPage);
+
+document.getElementById("lgGoogle").onclick = function () {
+  document.getElementById("lgMsg").textContent = "Google দিয়ে ঢোকা শীঘ্রই চালু হবে।";
+};
+document.getElementById("lgGuest").onclick = function () {
+  loginPage.style.display = "none";
+};
+
+</script>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+// ===== Firebase config =====
+const firebaseConfig = {
+  apiKey: "AIzaSyBWJGvpL6-0p5wGZmTrAqaybaUC3QBfwPI",
+  authDomain: "prajna-ai-dfc58.firebaseapp.com",
+  projectId: "prajna-ai-dfc58",
+  storageBucket: "prajna-ai-dfc58.firebasestorage.app",
+  messagingSenderId: "106164097544",
+  appId: "1:106164097544:web:d33370aa7e6ff07edaf7bd"
+};
+
+var app = initializeApp(firebaseConfig);
+var auth = getAuth(app);
+var provider = new GoogleAuthProvider();
+provider.setCustomParameters({ prompt: "select_account" });
+
+// ===== লগইন বাটন =====
+document.getElementById("lgGoogle").onclick = function () {
+  document.getElementById("lgMsg").textContent = "অপেক্ষা করুন...";
+  signInWithPopup(auth, provider).catch(function (e) {
+    document.getElementById("lgMsg").textContent = "ঢোকা গেল না: " + e.code;
+  });
+};
+
+// ===== প্রোফাইল পেজ =====
+var pst = document.createElement("style");
+pst.textContent =
+  ".pfpage{position:fixed;inset:0;z-index:9998;background:#efe9e1;display:none;flex-direction:column;align-items:center;padding:20px;overflow:auto;}" +
+  ".pfback{align-self:flex-start;background:#f3e5f5;border:none;border-radius:30px;color:#800080;font-size:22px;font-weight:bold;padding:12px 22px;margin-top:6px;}" +
+  ".pfimg,.pfinit{width:110px;height:110px;border-radius:50%;margin-top:30px;}" +
+  ".pfimg{object-fit:cover;}" +
+  ".pfinit{background:#800080;color:#fff;font-size:48px;font-weight:bold;display:flex;align-items:center;justify-content:center;}" +
+  ".pfname{font-size:22px;font-weight:bold;color:#222;margin-top:18px;text-align:center;}" +
+  ".pfmail{font-size:15px;color:#555;margin-top:6px;word-break:break-all;text-align:center;}" +
+  ".pfnote{font-size:13px;color:#888;margin-top:18px;}" +
+  ".pfout{margin-top:36px;width:100%;max-width:340px;padding:13px;border-radius:30px;border:2px solid #800080;background:transparent;color:#800080;font-size:16px;font-weight:bold;}";
+document.head.appendChild(pst);
+
+var pf = document.createElement("div");
+pf.className = "pfpage";
+pf.innerHTML =
+  '<button class="pfback" id="pfBack">← ফিরে যান</button>' +
+  '<img class="pfimg" id="pfImg" style="display:none">' +
+  '<div class="pfinit" id="pfInit">?</div>' +
+  '<div class="pfname" id="pfName"></div>' +
+  '<div class="pfmail" id="pfMail"></div>' +
+  '<div class="pfnote">Google অ্যাকাউন্ট দিয়ে ঢুকেছেন</div>' +
+  '<button class="pfout" id="pfOut">লগআউট</button>';
+document.body.appendChild(pf);
+
+var avatarEls = [];
+document.querySelectorAll("*").forEach(function (el) {
+  if (el.children.length === 0 && el.textContent.trim() === "ফ" && el.offsetWidth < 90) { avatarEls.push(el); }
+
+});
+
+document.addEventListener("click", function (e) {
+  for (var i = 0; i < avatarEls.length; i++) {
+    var a = avatarEls[i];
+    var box = (a.parentElement && a.parentElement.offsetWidth < 80) ? a.parentElement : a;
+    if (box.contains(e.target) && !e.target.closest(".pen")) {
+      e.stopPropagation();
+      e.preventDefault();
+      pf.style.display = "flex";
+      return;
+    }
+  }
+}, true);
+
+document.getElementById("pfBack").onclick = function () { pf.style.display = "none"; };
+
+document.getElementById("pfOut").onclick = function () {
+  signOut(auth).then(function () { location.reload(); });
+};
+
+// ===== কে ঢুকেছে সেটা দেখা =====
+onAuthStateChanged(auth, function (user) {
+  var lp = document.querySelector(".loginpage");
+  if (!user) { return; }
+  if (lp) { lp.style.display = "none"; }
+  var nm = user.displayName || "";
+  var ml = user.email || "";
+  var ini = (nm || ml || "?").charAt(0).toUpperCase();
+  document.getElementById("pfName").textContent = nm;
+  document.getElementById("pfMail").textContent = ml;
+  document.getElementById("pfInit").textContent = ini;
+  avatarEls.forEach(function (a) { a.textContent = ini; });
+  avatarEls.forEach(function (a) {
+    a.style.flexShrink = "0";
+    var n = a.nextElementSibling;
+    if (n && n.children.length === 0 && n.textContent.trim().length > 0 && n.textContent.trim().length < 60) {
+      n.textContent = nm || ml;
+      n.style.cssText += ";flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;";
+      if (n.nextElementSibling) { n.nextElementSibling.style.flexShrink = "0"; }
+    }
+  });
+  if (user.photoURL) {
+    var im = document.getElementById("pfImg");
+    im.src = user.photoURL;
+    im.style.display = "block";
+    document.getElementById("pfInit").style.display = "none";
+  }
+});
+// ===== অতিথি বাদ, বন্ধ বাটন, লগইন ছাড়া মেসেজ বন্ধ =====
+var gBtn = document.getElementById("lgGuest");
+if (gBtn) { gBtn.style.display = "none"; }
+var lgp = document.querySelector(".loginpage");
+if (lgp) {
+  var orEl = lgp.querySelector(".lgor");
+  if (orEl) { orEl.style.display = "none"; }
+  var cb = document.createElement("button");
+  cb.textContent = "✕";
+  cb.style.cssText = "position:absolute;top:16px;left:16px;width:48px;height:48px;border-radius:50%;border:none;background:#f3e5f5;color:#800080;font-size:24px;font-weight:bold;";
+  cb.onclick = function () { lgp.style.display = "none"; };
+  lgp.appendChild(cb);
+}
+
+
+var prevFetch = window.fetch;
+window.fetch = async function (url, options) {
+  if (typeof url === "string" && url.indexOf("generativelanguage.googleapis.com") !== -1) {
+    if (!auth.currentUser) {
+      if (lgp) { lgp.style.display = "flex"; }
+      return Promise.reject(new Error("login needed"));
+    }
+    var idToken = await auth.currentUser.getIdToken();
+    var oldH = (options && options.headers) ? options.headers : {};
+    var newH = {};
+    for (var k in oldH) { newH[k] = oldH[k]; }
+    newH["Authorization"] = "Bearer " + idToken;
+    options = Object.assign({}, options, { headers: newH });
+  }
+  return prevFetch(url, options);
+};
+// ===== অনলাইন চ্যাট তালিকা (Firestore) =====
+var fs = await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js");
+var db = fs.getFirestore(app);
+var cloudIds = new Set();
+
+function chatToCloud(c) {
+  var m = [];
+  for (var i = 0; i < c.msgs.length; i++) {
+    { m.push({ who: c.msgs[i].who, text: String(c.msgs[i].text), src: c.msgs[i].src || "" }); }
+  }
+  var ms = JSON.stringify(m);
+  var mem = JSON.stringify(c.memory || []);
+  if (ms.length + mem.length > 900000) { mem = "[]"; }
+  if (ms.length > 900000) { return null; }
+  return { title: c.title || "", msgs: ms, memory: mem, updatedAt: Date.now() };
+}
+
+function uploadChat(c) {
+  var u = auth.currentUser;
+  if (!u || !c || !c.msgs) { return; }
+  var data = chatToCloud(c);
+  if (!data || data.msgs === "[]") { return; }
+  fs.setDoc(fs.doc(db, "users", u.uid, "chats", String(c.id)), data).then(function () {
+    cloudIds.add(String(c.id));
+  }).catch(function (e) { console.log("sync error", e); });
+}
+
+var origSave = window.saveChats;
+window.saveChats = function () {
+  origSave();
+  for (var i = 0; i < chatsDB.length; i++) {
+    if (chatsDB[i].id === currentId) { uploadChat(chatsDB[i]); }
+  }
+};
+
+var origRender = window.renderChats;
+window.renderChats = function () {
+  origRender();
+  var u = auth.currentUser;
+  if (!u) { return; }
+  var have = new Set();
+  for (var i = 0; i < chatsDB.length; i++) { have.add(String(chatsDB[i].id)); }
+  cloudIds.forEach(function (id) {
+    if (!have.has(id)) {
+      cloudIds.delete(id);
+      fs.deleteDoc(fs.doc(db, "users", u.uid, "chats", id)).catch(function () {});
+    }
+  });
+};
+
+function syncFromCloud(user) {
+  fs.getDocs(fs.collection(db, "users", user.uid, "chats")).then(function (snap) {
+    var have = {};
+    for (var i = 0; i < chatsDB.length; i++) { have[String(chatsDB[i].id)] = true; }
+    var added = 0;
+    snap.forEach(function (d) {
+      cloudIds.add(d.id);
+      if (!have[d.id]) {
+        var x = d.data();
+        try {
+          chatsDB.push({ id: Number(d.id), title: x.title, msgs: JSON.parse(x.msgs), memory: JSON.parse(x.memory || "[]") });
+          added++;
+        } catch (e) {}
+      }
+    });
+    for (var j = 0; j < chatsDB.length; j++) {
+      if (!cloudIds.has(String(chatsDB[j].id))) { uploadChat(chatsDB[j]); }
+    }
+    if (added > 0) {
+      chatsDB.sort(function (a, b) { return a.id - b.id; });
+      try { localStorage.setItem("chats", JSON.stringify(chatsDB)); } catch (e) {}
+    }
+    renderChats();
+  }).catch(function (e) { console.log("load error", e); });
+}
+
+onAuthStateChanged(auth, function (user) {
+  if (user) {
+    syncFromCloud(user);
+  } else {
+    cloudIds.clear();
+    chatsDB.length = 0;
+    try { localStorage.removeItem("chats"); } catch (e) {}
+    renderChats();
+  }
+});
+// ===== ভিডিও ফোনে জমা রাখা (IndexedDB) =====
+var vdb = await new Promise(function (ok) {
+  try {
+    var rq = indexedDB.open("prajnaVideos", 1);
+    rq.onupgradeneeded = function () { rq.result.createObjectStore("v"); };
+    rq.onsuccess = function () { ok(rq.result); };
+    rq.onerror = function () { ok(null); };
+  } catch (e) { ok(null); }
+});
+
+function vPut(id, blob) {
+  if (!vdb) { return; }
+  try { vdb.transaction("v", "readwrite").objectStore("v").put(blob, id); } catch (e) {}
+}
+
+function vGet(id) {
+  return new Promise(function (ok) {
+    if (!vdb) { ok(null); return; }
+    try {
+      var r = vdb.transaction("v").objectStore("v").get(id);
+      r.onsuccess = function () { ok(r.result || null); };
+      r.onerror = function () { ok(null); };
+    } catch (e) { ok(null); }
+  });
+}
+
+var origSaveMedia = window.saveMediaCard;
+window.saveMediaCard = function (card) {
+  var before = currentMsgs.length;
+  origSaveMedia(card);
+  var rec = currentMsgs[currentMsgs.length - 1];
+  if (currentMsgs.length > before && rec && rec.who === "media" && card.classList.contains("file") && card.dataset.src) {
+    var id = "v" + Date.now() + Math.floor(Math.random() * 1000);
+    rec.vid = id;
+    fetch(card.dataset.src).then(function (r) { return r.blob(); }).then(function (b) { vPut(id, b); }).catch(function () {});
+  }
+};
+
+var origShowMedia = window.showMediaCard;
+window.showMediaCard = function (rec) {
+  origShowMedia(rec);
+  if (!rec || !rec.src || !rec.vid) { return; }
+  var cards = chat.querySelectorAll(".mebox");
+  var last = cards[cards.length - 1];
+  if (!last) { return; }
+  vGet(rec.vid).then(function (b) {
+    if (b) { last.dataset.src = URL.createObjectURL(b); }
+  });
+};
+
+chat.addEventListener("click", function (event) {
+  var item = event.target.closest(".mebox");
+  if (item && !item.classList.contains("file") && item.dataset.src) {
+    event.stopImmediatePropagation();
+    vvid.src = item.dataset.src;
+    viewer.classList.add("video");
+    viewer.classList.add("open");
+    vvid.play();
+  }
+}, true);
+// ===== উত্তর চলার সময় থামানোর বাটন =====
+var stopCtl = null;
+var prevFetch3 = window.fetch;
+window.fetch = function (url, options) {
+  if (typeof url !== "string" || url.indexOf("generativelanguage.googleapis.com") === -1) {
+    return prevFetch3(url, options);
+  }
+  var ctl = new AbortController();
+  stopCtl = ctl;
+  var opts = Object.assign({}, options, { signal: ctl.signal });
+  return prevFetch3(url, opts).then(function (res) {
+    if (!res.body) { return res; }
+    var reader = res.body.getReader();
+    var stream = new ReadableStream({
+      pull: function (c) {
+        return reader.read().then(function (r) {
+          if (r.done) { c.close(); } else { c.enqueue(r.value); }
+        }).catch(function () {
+          try { c.close(); } catch (e) {}
+        });
+      },
+      cancel: function () { try { reader.cancel(); } catch (e) {} }
+    });
+    return new Response(stream, { status: res.status, statusText: res.statusText, headers: res.headers });
+  }, function (err) {
+    if (err && err.name === "AbortError") { return new Response("", { status: 200 }); }
+    throw err;
+  });
+};
+
+var sendBtn = document.querySelector(".send");
+var liveBtn = document.querySelector(".live");
+var inputBox = document.querySelector(".box");
+var oldHint = inputBox.placeholder;
+var stopBtn = document.createElement("button");
+stopBtn.textContent = "■";
+stopBtn.style.cssText = "display:none;width:44px;height:44px;flex:0 0 auto;border-radius:50%;border:none;background:#800080;color:#fff;font-size:18px;cursor:pointer;";
+sendBtn.parentNode.insertBefore(stopBtn, sendBtn);
+
+function setBusy(on) {
+  inputBox.disabled = on;
+  inputBox.placeholder = on ? "উত্তর আসছে..." : oldHint;
+  stopBtn.style.display = on ? "inline-block" : "none";
+  sendBtn.style.display = on ? "none" : "";
+  if (liveBtn) { liveBtn.style.display = on ? "none" : ""; }
+}
+
+stopBtn.onclick = function () {
+  if (stopCtl) { stopCtl.abort(); }
+};
+
+var origAsk = window.askGemini;
+window.askGemini = function (q) {
+  setBusy(true);
+  var p = origAsk(q);
+  p.then(function () { setBusy(false); }, function () { setBusy(false); });
+  return p;
+};
+// ===== থামানোর বাটনের জায়গা ঠিক করা =====
+document.body.appendChild(stopBtn);
+stopBtn.style.position = "fixed";
+stopBtn.style.zIndex = "9999";
+stopBtn.style.padding = "0";
+var stopTimer = null;
+function placeStop() {
+  var r = liveBtn.getBoundingClientRect();
+  stopBtn.style.left = r.left + "px";
+  stopBtn.style.top = r.top + "px";
+  stopBtn.style.width = r.width + "px";
+  stopBtn.style.height = r.height + "px";
+}
+setBusy = function (on) {
+  inputBox.disabled = on;
+  inputBox.placeholder = on ? "উত্তর আসছে..." : oldHint;
+  sendBtn.style.display = on ? "none" : "";
+  liveBtn.style.visibility = on ? "hidden" : "";
+  stopBtn.style.display = on ? "block" : "none";
+  clearInterval(stopTimer);
+  if (on) { placeStop(); stopTimer = setInterval(placeStop, 100); }
+};
+</script>
