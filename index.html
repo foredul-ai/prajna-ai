@@ -2769,4 +2769,29 @@ setBusy = function (on) {
   clearInterval(stopTimer);
   if (on) { placeStop(); stopTimer = setInterval(placeStop, 100); }
 };
+    // ===== স্পনসর ব্যানার =====
+(function () {
+  var SPONSOR_TEXT = "আপনার ব্যবসার প্রচার এখানে দিন";
+  var SPONSOR_LINK = "";
+  if (!SPONSOR_TEXT) { return; }
+  var header = document.querySelector(".top");
+  if (!header) { return; }
+  var bar = document.createElement("div");
+  bar.style.cssText = "display:flex;align-items:center;gap:8px;padding:6px 12px;background:#fff8e1;color:#5d4037;font-size:13px;border-bottom:1px solid #f0e0b0;";
+  var tag = document.createElement("span");
+  tag.textContent = "স্পনসর";
+  tag.style.cssText = "background:#ffd54a;color:#4a0a63;border-radius:6px;padding:1px 6px;font-size:11px;font-weight:bold;";
+  var msg = document.createElement(SPONSOR_LINK ? "a" : "span");
+  msg.textContent = SPONSOR_TEXT;
+  if (SPONSOR_LINK) { msg.href = SPONSOR_LINK; msg.target = "_blank"; msg.rel = "noopener sponsored"; msg.style.color = "#5d4037"; }
+  msg.style.flex = "1";
+  var x = document.createElement("button");
+  x.textContent = "×";
+  x.style.cssText = "border:none;background:transparent;font-size:18px;color:#5d4037;";
+  x.onclick = function () { bar.remove(); };
+  bar.appendChild(tag);
+  bar.appendChild(msg);
+  bar.appendChild(x);
+  header.insertAdjacentElement("afterend", bar);
+})();
 </script>
