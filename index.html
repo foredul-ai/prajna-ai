@@ -2785,6 +2785,9 @@ var SPONSOR_LINK = "https://www.tiktok.com/@user.12345678foredul";
   msg.textContent = SPONSOR_TEXT;
   if (SPONSOR_LINK) { msg.href = SPONSOR_LINK; msg.target = "_blank"; msg.rel = "noopener sponsored"; msg.style.color = "#5d4037"; }
   msg.style.flex = "1";
+    if (SPONSOR_LINK) { msg.onclick = function (e) { e.preventDefault(); var w = window.open(SPONSOR_LINK, "_blank"); if (!w) { location.href = SPONSOR_LINK; } }; }
+bar.style.position = "relative";
+bar.style.zIndex = "5";
   var x = document.createElement("button");
   x.textContent = "×";
   x.style.cssText = "border:none;background:transparent;font-size:18px;color:#5d4037;";
