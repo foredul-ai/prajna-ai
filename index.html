@@ -1062,7 +1062,7 @@ for (var s = 0; s < samples.length; s++) { samples[s].remove(); }
 function showWelcome() {
   if (chat.querySelector(".welcome")) { return; }
   var w = document.createElement("div");
-  w.className = "welcome";
+  w.className = "welcome"; setTimeout(function () { var b = document.createElement("div"); b.style.cssText = "display:flex;flex-direction:column;gap:10px;margin-top:20px;"; ["একটা রচনা লেখো: আমার প্রিয় ঋতু", "আমার জন্য একটা CV বানিয়ে দাও", "ইংরেজি শেখাও: সহজ ১০টা বাক্য", "একটা মজার গল্প বলো"].forEach(function (t) { var x = document.createElement("button"); x.textContent = t; x.style.cssText = "background:#fff;color:#800080;border:1.5px solid #800080;border-radius:22px;padding:11px 14px;font-size:15px;"; x.onclick = function () { var box = document.querySelector(".box"); box.value = t; box.dispatchEvent(new Event("input")); document.querySelector(".send").click(); }; b.appendChild(x); }); w.appendChild(b); }, 0);
   w.textContent = "আমি আপনার Prajna Ai। কী জানতে চান?";
   chat.insertBefore(w, chat.firstChild);
 }
