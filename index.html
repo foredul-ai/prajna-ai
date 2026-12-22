@@ -1,4 +1,8 @@
 <meta charset="UTF-8">
+<meta name="description" content="বাংলা AI সহকারী। রচনা, CV, গল্প, ইংরেজি শেখা, ফ্রিতে।">
+<meta property="og:title" content="Prajna Ai - আপনার বাংলা AI সহকারী">
+<meta property="og:description" content="রচনা, CV, গল্প, ইংরেজি শেখা, ফ্রিতে।">
+<meta property="og:image" content="https://foredul-ai.github.io/prajna-ai/prajna-icon.png">
 <link rel="icon" type="image/png" href="prajna-icon.png">
 <link rel="apple-touch-icon" href="prajna-icon.png">
 <meta name="theme-color" content="#7b1590">
@@ -2882,4 +2886,27 @@ document.addEventListener("click", function (e) {
   a.remove();
   setTimeout(function () { URL.revokeObjectURL(a.href); }, 10000);
 }, true);
+</script>
+<script>
+// ===== অন্য অ্যাপের ভেতরে খুললে Chrome-এ পাঠানো =====
+(function () {
+  if (!/; wv\)|Version\/4\.0.*Chrome|FBAN|FBAV|Instagram/i.test(navigator.userAgent)) { return; }
+  var url = "https://foredul-ai.github.io/prajna-ai/";
+  var box = document.createElement("div");
+  box.style.cssText = "position:fixed;inset:0;z-index:2147483647;background:#efe9e1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:28px;text-align:center;font-size:18px;color:#222;";
+  box.innerHTML =
+    '<img src="prajna-icon.png" alt="" style="width:90px;height:90px;border-radius:22px;">' +
+    '<div>ভালোভাবে ঢুকতে অ্যাপটি <b>Chrome</b>-এ খুলুন</div>' +
+    '<a href="intent://foredul-ai.github.io/prajna-ai/#Intent;scheme=https;package=com.android.chrome;end" style="background:#800080;color:#fff;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;">Chrome-এ খুলুন</a>' +
+    '<button id="cpLink" style="background:none;border:1.5px solid #800080;color:#800080;padding:12px 22px;border-radius:30px;font-size:16px;">লিংক কপি করুন</button>' +
+    '<div style="font-size:14px;color:#666;">বোতাম কাজ না করলে লিংক কপি করে Chrome-এ পেস্ট করুন</div>';
+  document.body.appendChild(box);
+  box.querySelector("#cpLink").onclick = function () {
+    var t = document.createElement("textarea");
+    t.value = url; document.body.appendChild(t); t.select();
+    var ok = document.execCommand("copy");
+    t.remove();
+    this.textContent = ok ? "কপি হয়েছে ✓" : url;
+  };
+})();
 </script>
