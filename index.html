@@ -2799,3 +2799,58 @@ bar.style.zIndex = "5";
   header.insertAdjacentElement("afterend", bar);
 })();
 </script>
+<script>
+// ===== বললে ফাইল বানিয়ে দেওয়া =====
+(function () {
+  try {
+    SYSTEM_TEXT += " ব্যবহারকারী ফাইল চাইলে কখনো বলবে না যে ফাইল দিতে পারো না। শুধু চাওয়া লেখাটা পুরো লিখে দাও, অ্যাপ নিজেই সেটার ফাইল বানিয়ে দেবে।";
+  } catch (e) {}
+  function asked(acts) {
+    var last = "";
+    document.querySelectorAll(".me, .mebox").forEach(function (q) {
+      if (q.compareDocumentPosition(acts) & Node.DOCUMENT_POSITION_FOLLOWING) { last = q.textContent; }
+    });
+    return /ফাইল|file/i.test(last);
+  }
+  function textOf(acts) {
+    var box = acts.parentNode, parts = [];
+    if (box.classList.contains("chat")) {
+      var p = acts.previousElementSibling;
+      while (p && !p.matches(".me, .mebox, .acts")) { parts.unshift(p.innerText); p = p.previousElementSibling; }
+    } else {
+      Array.prototype.forEach.call(box.children, function (c) {
+        if (c !== acts) { parts.push(c.innerText); }
+      });
+    }
+    return parts.join("\n\n").trim();
+  }
+  function save(text) {
+    if (!text) { alert("নামানোর মতো লেখা পাওয়া যায়নি"); return; }
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob(["\ufeff" + text], { type: "text/plain;charset=utf-8" }));
+    a.download = "prajna-" + Date.now() + ".txt";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 10000);
+  }
+  function addButtons() {
+    document.querySelectorAll(".copyans").forEach(function (copy) {
+      var acts = copy.parentNode;
+      var b = acts.querySelector(".savefile");
+      if (b && b.dataset.ready) { return; }
+      if (!b) { b = document.createElement("button"); b.className = "savefile"; acts.appendChild(b); }
+      b.dataset.ready = "1";
+      var big = asked(acts);
+      b.textContent = big ? "📄 আপনার ফাইল তৈরি, নামাতে চাপুন" : "⬇ ফাইল";
+      b.style.cssText = big
+        ? "display:block;width:100%;height:auto;margin-top:8px;padding:12px;border:none;border-radius:14px;background:#800080;color:#fff;font-size:15px;"
+        : "background:none;border:1px solid #800080;color:#800080;border-radius:14px;padding:3px 10px;font-size:13px;margin-left:6px;width:auto;height:auto;";
+      if (big) { acts.style.flexWrap = "wrap"; }
+      b.onclick = function () { save(textOf(acts)); };
+    });
+  }
+  new MutationObserver(addButtons).observe(document.body, { childList: true, subtree: true });
+  addButtons();
+})();
+</script>
