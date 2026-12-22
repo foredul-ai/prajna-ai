@@ -2854,3 +2854,32 @@ bar.style.zIndex = "5";
   addButtons();
 })();
 </script>
+<script>
+// ===== বড় লেখার ফাইল =====
+document.addEventListener("click", function (e) {
+  var b = e.target.closest ? e.target.closest(".savefile") : null;
+  if (!b) { return; }
+  e.stopPropagation();
+  e.preventDefault();
+  var acts = b.parentNode, box = acts.parentNode, parts = [];
+  if (box.classList.contains("chat")) {
+    var p = acts.previousElementSibling;
+    while (p && !p.matches(".me, .mebox, .acts")) { parts.unshift(p.innerText); p = p.previousElementSibling; }
+  } else {
+    Array.prototype.forEach.call(box.children, function (c) {
+      if (c !== acts) { parts.push(c.innerText); }
+    });
+  }
+  var text = parts.join("\n\n").trim();
+  if (!text) { alert("নামানোর মতো লেখা পাওয়া যায়নি"); return; }
+  var safe = text.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  var page = '<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prajna Ai</title><body style="margin:0;padding:18px;background:#fff;color:#222;font-size:19px;line-height:1.8;white-space:pre-wrap;word-wrap:break-word;">' + safe;
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([page], { type: "text/html;charset=utf-8" }));
+  a.download = "prajna-" + Date.now() + ".html";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(function () { URL.revokeObjectURL(a.href); }, 10000);
+}, true);
+</script>
